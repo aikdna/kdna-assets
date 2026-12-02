@@ -18,46 +18,46 @@
   },
   "accepted_cli": {
     "name": "@aikdna/kdna-cli",
-    "version": "0.44.0"
+    "version": "0.47.0"
   },
   "accepted_core": {
-    "version": "0.37.11",
-    "tar_sha256": "48626d4e26cb0bc47ce89a6694647b696c6dd241a0f3e3e84d4b7bdada8d83f4"
+    "version": "0.37.12",
+    "tar_sha256": "55735b9fdcc2196e4c9382a4a6762c9dbba4c0204a057f084ac1826f45512484"
   },
   "accepted_read": {
-    "version": "0.13.5",
-    "tar_sha256": "8444d65417188a225903c2357bcd144a557d646f438db1d356d4073506c3fc58"
+    "version": "0.13.6",
+    "tar_sha256": "ab6cfeb7dbc76e9a1854b2e963f8d6c6d1a21c85c929cc7666a467f06da69160"
   },
   "route_contracts": [
     {
       "file": "sections/contract.json",
-      "bytes": 573246,
-      "sha256": "3e407c8f2efbbbaff72a03322f57a302ac85b5100a99aea979a17a61b3fa4dd7"
+      "bytes": 375511,
+      "sha256": "7001537c50a460d196caca651ff37f9c6829721fadc7e152ab4e0274335456c5"
     },
     {
       "file": "sectionbytes/contract.json",
-      "bytes": 31759,
-      "sha256": "1c0c0ed48f34fe67292c82ac627b112a821d11463d25b82551c2af70db1c26c3"
+      "bytes": 14738,
+      "sha256": "09ab78869ebacc3f55567d453b206f98a53ea9a48b313999dce3f6724d5ac9f6"
     },
     {
       "file": "retained/contract.json",
-      "bytes": 293273,
-      "sha256": "634df4f728c7045dbbb6ef5379a0457391a2aa70d5b92915ad22895dfa12bf82"
+      "bytes": 28204,
+      "sha256": "31d98c520af766f24bd7e6cd125cb3afc9f273a31a43cb3224236749514ec03c"
     },
     {
       "file": "creation06/contract.json",
-      "bytes": 71537,
-      "sha256": "15f5182f88ec3115a22fc324724cf0cafb11c1358509c62b9378a496565689e9"
+      "bytes": 25872,
+      "sha256": "8d0b821a0417d1ec4f5af559ee216a57646a873498a3faf13dbff2d1ee4e0f46"
     },
     {
       "file": "source06/contract.json",
-      "bytes": 76676,
-      "sha256": "41e42d944b6cc3413a7ef7dde1d7aff4b77322e08d406fc4c4937aff1a54c063"
+      "bytes": 26180,
+      "sha256": "83aa2c67c8d077f308be72f61a90fb42661d156125505b848f29cb533b1804a8"
     },
     {
       "file": "migration06/contract.json",
-      "bytes": 46892,
-      "sha256": "2a5bd16a151a7501c3a6b863232d32e6fcb3ed24a9a53dff88ae1247abca6ca0"
+      "bytes": 21657,
+      "sha256": "46ad80c4c7f6e208d46bbbd74e38b1cbf1e70454682dc9382a1fe625f82d9d38"
     }
   ],
   "component_semantics": {
@@ -65,30 +65,30 @@
     "contract_version": "2.0.0",
     "definition_digest": "sha256:37e857cc4e43f7283a51ee6abe1f6e8401803902e8dc47f6d14d712aa7d7b089"
   },
-  "generated_contract_sha256": "5e88f2862e11231555edc16a5e0268f548845b2a7b8fe707ec9a26c1ac23399b",
+  "generated_contract_sha256": "e69633938ed185977c58905ea041f10d24692c8f35890bd36c4ec5fc6622ca6b",
   "packages": [
     {
       "name": "@aikdna/kdna-cli",
-      "version": "0.44.0",
-      "archive": "vendor/aikdna-kdna-cli-0.44.0.tgz",
-      "bytes": 95843,
-      "sha256": "d5df53fd9545d8d0ac70ac2d740415bed4c80e1832bfb6032f6d2070c7405167",
+      "version": "0.47.0",
+      "archive": "vendor/aikdna-kdna-cli-0.47.0.tgz",
+      "bytes": 150659,
+      "sha256": "ce46a68ef2c1d7462c3ce518f0457e8a3b30e91816ab991fa314cac40a4f2deb",
       "members": 22
     },
     {
       "name": "@aikdna/kdna-core",
-      "version": "0.37.11",
-      "archive": "vendor/aikdna-kdna-core-0.37.11.tgz",
-      "bytes": 8495819,
-      "sha256": "48626d4e26cb0bc47ce89a6694647b696c6dd241a0f3e3e84d4b7bdada8d83f4",
-      "members": 465
+      "version": "0.37.12",
+      "archive": "vendor/aikdna-kdna-core-0.37.12.tgz",
+      "bytes": 768297,
+      "sha256": "55735b9fdcc2196e4c9382a4a6762c9dbba4c0204a057f084ac1826f45512484",
+      "members": 325
     },
     {
       "name": "@aikdna/kdna-read",
-      "version": "0.13.5",
-      "archive": "vendor/aikdna-kdna-read-0.13.5.tgz",
-      "bytes": 3238681,
-      "sha256": "8444d65417188a225903c2357bcd144a557d646f438db1d356d4073506c3fc58",
+      "version": "0.13.6",
+      "archive": "vendor/aikdna-kdna-read-0.13.6.tgz",
+      "bytes": 346830,
+      "sha256": "ab6cfeb7dbc76e9a1854b2e963f8d6c6d1a21c85c929cc7666a467f06da69160",
       "members": 99
     },
     {
@@ -117,11 +117,11 @@
     },
     {
       "name": "cbor-x",
-      "version": "1.6.5",
-      "archive": "vendor/cbor-x-1.6.5.tgz",
-      "bytes": 419049,
-      "sha256": "219be6b1732913143a86ccd79a44a9ea78dd2f34450845ce2109c979b918beeb",
-      "members": 31
+      "version": "1.6.9",
+      "archive": "vendor/cbor-x-1.6.9.tgz",
+      "bytes": 508051,
+      "sha256": "d647d73cc6e97744554f84d1ce0a0111f58633f6883f1e7c175ea10b27284924",
+      "members": 32
     },
     {
       "name": "fast-deep-equal",
@@ -164,7 +164,7 @@
       "members": 4
     }
   ],
-  "toolchain_files_sha256": "345a3ba8071ac08f938cd56532d763e2d7b2440898f4458f9b81d3ab18e5b9cb",
+  "toolchain_files_sha256": "32d6a616d845c9e87598823db3090e54bd379737489a96baaa3de25f687a0eca",
   "authority_limit": "Exact technical dependency coordinates. Whole admission, authorship, confirmation, reading permission, catalog-only versus body disclosure, actions, content quality and per-file licenses remain separate.",
   "component_semantics_digest": "sha256:37e857cc4e43f7283a51ee6abe1f6e8401803902e8dc47f6d14d712aa7d7b089"
 }
