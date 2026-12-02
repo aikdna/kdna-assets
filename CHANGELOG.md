@@ -1,3 +1,8 @@
+## Toolchain Alignment (`0.47.0` / `0.37.12` / `0.13.6`) — 2026-12-02
+
+- Upgrade the offline vendored toolchain and exact manifest graph (`vendor/`, `package.json`, `package-lock.json`, `toolchain-files.json`, `public-contract-binding.json`, and `index/current.json`) to published `@aikdna/kdna-core@0.37.12`, `@aikdna/kdna-read@0.13.6`, `@aikdna/kdna-cli@0.47.0`, and `cbor-x@1.6.9`, reducing total `vendor/` archive size from `13,110,597` bytes (`12.50 MiB`) to `2,635,042` bytes (`2.51 MiB`).
+- Align active documentation and tests (`README.md`, `docs/current-reception-criteria.md`, `references/public/README.md`, `references/public/kdna-whitepaper/README.md`, `tests/ci-leg-pin-policy.test.mjs`, and `tests/current-read.test.mjs`) with `@aikdna/kdna-cli@0.47.0` and `@aikdna/kdna-mcp-server@0.8.5`, preserving all published `.kdna` artifacts and `.sha256` sidecars byte-for-byte unchanged.
+
 ## KDNA Whitepaper `1.0.2` (`@aikdna/kdna-whitepaper` & `@aikdna/kdna-whitepaper-en`) — 2026-11-18
 
 - Publish **《KDNA白皮书》 `v1.0.2`** (`kdna-whitepaper-1.0.2.zh-CN.kdna`, `2,725,359` bytes, `sha256:e344944a53f8d4bb2ca40a8d42bcd3c104e3067bfa92dce99e327cbc5aed40aa`, creator `张零`) and **_KDNA Whitepaper_ `v1.0.2`** (`kdna-whitepaper-1.0.2.en.kdna`, `2,843,386` bytes, `sha256:6da515820eed210508d72a4ddbf68f7052cb180afe592c64e85e9a3fbb60c49e`, creator `Zhang Ling`) under `CC-BY-4.0`, indexing both in `index/current.json` while retaining `1.0.1` `.kdna` and `.sha256` files in-place for explicit `kdna diff` verification and version-pinned links.

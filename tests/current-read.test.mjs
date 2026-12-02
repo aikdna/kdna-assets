@@ -31,7 +31,7 @@ function toolchainCopy(){
 
 function simulatePlatformOptionalPackage(root){
   const dir=join(root,'node_modules/@cbor-extract/cbor-extract-linux-x64');mkdirSync(dir,{recursive:true});
-  writeFileSync(join(dir,'package.json'),'{"name":"@cbor-extract/cbor-extract-linux-x64","version":"2.2.2"}\n');
+  writeFileSync(join(dir,'package.json'),'{"name":"@cbor-extract/cbor-extract-linux-x64","version":"2.2.3"}\n');
 }
 
 function syntheticEntry(id='synthetic-read-observation'){
@@ -308,9 +308,9 @@ test('public binding and archive receipts describe the exact stable native graph
     read:'kdna.read/0.7.0-candidate',
   });
   for(const [name,version] of [
-    ['@aikdna/kdna-core','0.37.11'],
-    ['@aikdna/kdna-read','0.13.5'],
-    ['@aikdna/kdna-cli','0.44.0'],
+    ['@aikdna/kdna-core','0.37.12'],
+    ['@aikdna/kdna-read','0.13.6'],
+    ['@aikdna/kdna-cli','0.47.0'],
   ]){
     const row=binding.packages.find(entry=>entry.name===name);
     assert.ok(row);
