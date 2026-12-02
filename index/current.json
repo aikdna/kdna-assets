@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "kind": "kdna-current-index",
-  "updated": "2026-12-02T03:35:00.000Z",
+  "updated": "2026-12-02T07:22:00.000Z",
   "repository": "https://github.com/aikdna/kdna-assets",
   "listing_policy": "AIKDNA reference display only. Listing does not imply endorsement, correctness, quality, expertise, protocol approval, or official truth.",
   "assets": [
@@ -43,7 +43,7 @@
         {
           "path": "references/public/kdna-whitepaper/README.md",
           "bytes": 11741,
-          "sha256": "fbcc90c5d25e7c3c1453b56d40987b4b943fbca56c37e0fc349774ec925ea6f8"
+          "sha256": "de056fc9c7a35f327b081770d30c5f29bdf67d3469d5009d898d21c638b77455"
         },
         {
           "path": "references/public/kdna-whitepaper/kdna-whitepaper-1.0.2.zh-CN.kdna",
@@ -57,7 +57,7 @@
         }
       ],
       "observation": {
-        "checked_at": "2026-12-02T03:35:00.000Z",
+        "checked_at": "2026-12-02T07:22:00.000Z",
         "method": "public_node_adapter",
         "core": {
           "status": "accepted",
@@ -118,7 +118,7 @@
         {
           "path": "references/public/kdna-whitepaper/README.md",
           "bytes": 11741,
-          "sha256": "fbcc90c5d25e7c3c1453b56d40987b4b943fbca56c37e0fc349774ec925ea6f8"
+          "sha256": "de056fc9c7a35f327b081770d30c5f29bdf67d3469d5009d898d21c638b77455"
         },
         {
           "path": "references/public/kdna-whitepaper/kdna-whitepaper-1.0.2.en.kdna",
@@ -132,7 +132,7 @@
         }
       ],
       "observation": {
-        "checked_at": "2026-12-02T03:35:00.000Z",
+        "checked_at": "2026-12-02T07:22:00.000Z",
         "method": "public_node_adapter",
         "core": {
           "status": "accepted",
@@ -157,5 +157,5 @@
     }
   ],
   "clusters": [],
-  "toolchain_binding_sha256": "62777438941530c6e912538c36c200fd7c092de27e0d229ce2839f6b8ce44b14"
+  "toolchain_binding_sha256": "42eef0d6ad2b51a5b15b22fc3fcbb1c631d18d8a7687e2e8f8913f95bfee0471"
 }

@@ -1,3 +1,8 @@
+## Toolchain Alignment (`0.47.1` / `0.37.12` / `0.13.6`) — 2026-12-02
+
+- Upgrade vendored `@aikdna/kdna-cli` from `0.47.0` to published `0.47.1` (`vendor/aikdna-kdna-cli-0.47.1.tgz`, `package.json`, `package-lock.json`, `toolchain-files.json`, `public-contract-binding.json`, and `index/current.json`), retaining `@aikdna/kdna-core@0.37.12`, `@aikdna/kdna-read@0.13.6`, and `cbor-x@1.6.9`.
+- Align active documentation and tests (`README.md`, `docs/current-reception-criteria.md`, `references/public/README.md`, `references/public/kdna-whitepaper/README.md`, `tests/ci-leg-pin-policy.test.mjs`, and `tests/current-read.test.mjs`) with `@aikdna/kdna-cli@0.47.1` and `@aikdna/kdna-mcp-server@0.8.6`, preserving all published `.kdna` artifacts and `.sha256` sidecars byte-for-byte unchanged.
+
 ## Toolchain Alignment (`0.47.0` / `0.37.12` / `0.13.6`) — 2026-12-02
 
 - Upgrade the offline vendored toolchain and exact manifest graph (`vendor/`, `package.json`, `package-lock.json`, `toolchain-files.json`, `public-contract-binding.json`, and `index/current.json`) to published `@aikdna/kdna-core@0.37.12`, `@aikdna/kdna-read@0.13.6`, `@aikdna/kdna-cli@0.47.0`, and `cbor-x@1.6.9`, reducing total `vendor/` archive size from `13,110,597` bytes (`12.50 MiB`) to `2,635,042` bytes (`2.51 MiB`).

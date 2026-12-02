@@ -310,7 +310,7 @@ test('public binding and archive receipts describe the exact stable native graph
   for(const [name,version] of [
     ['@aikdna/kdna-core','0.37.12'],
     ['@aikdna/kdna-read','0.13.6'],
-    ['@aikdna/kdna-cli','0.47.0'],
+    ['@aikdna/kdna-cli','0.47.1'],
   ]){
     const row=binding.packages.find(entry=>entry.name===name);
     assert.ok(row);
