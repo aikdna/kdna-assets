@@ -29,7 +29,7 @@
     "@noble/hashes": "file:vendor/noble-hashes-1.8.0.tgz",
     "pako": "file:vendor/pako-2.1.0.tgz",
     "require-from-string": "file:vendor/require-from-string-2.0.2.tgz",
-    "@aikdna/kdna-cli": "file:vendor/aikdna-kdna-cli-0.47.0.tgz"
+    "@aikdna/kdna-cli": "file:vendor/aikdna-kdna-cli-0.47.1.tgz"
   },
   "engines": {
     "node": ">=22"

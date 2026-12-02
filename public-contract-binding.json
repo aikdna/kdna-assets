@@ -18,7 +18,7 @@
   },
   "accepted_cli": {
     "name": "@aikdna/kdna-cli",
-    "version": "0.47.0"
+    "version": "0.47.1"
   },
   "accepted_core": {
     "version": "0.37.12",
@@ -69,10 +69,10 @@
   "packages": [
     {
       "name": "@aikdna/kdna-cli",
-      "version": "0.47.0",
-      "archive": "vendor/aikdna-kdna-cli-0.47.0.tgz",
-      "bytes": 150659,
-      "sha256": "ce46a68ef2c1d7462c3ce518f0457e8a3b30e91816ab991fa314cac40a4f2deb",
+      "version": "0.47.1",
+      "archive": "vendor/aikdna-kdna-cli-0.47.1.tgz",
+      "bytes": 151258,
+      "sha256": "0723090a2521d1d60428311a1a89f7dd682faa0782541f0fa8353990ecda52ba",
       "members": 22
     },
     {
@@ -164,7 +164,7 @@
       "members": 4
     }
   ],
-  "toolchain_files_sha256": "32d6a616d845c9e87598823db3090e54bd379737489a96baaa3de25f687a0eca",
+  "toolchain_files_sha256": "790669d834887a15c24b516d86386e25310c6aa6a747004c6cab955fd88137b9",
   "authority_limit": "Exact technical dependency coordinates. Whole admission, authorship, confirmation, reading permission, catalog-only versus body disclosure, actions, content quality and per-file licenses remain separate.",
   "component_semantics_digest": "sha256:37e857cc4e43f7283a51ee6abe1f6e8401803902e8dc47f6d14d712aa7d7b089"
 }
