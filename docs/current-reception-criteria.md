@@ -6,7 +6,7 @@ This page defines the technical reception criteria and current status for openly
 
 A public reference work is received into `index/current.json` only after one identified toolchain graph completes all five steps in order:
 
-1. **Creation & Export** — Bytes are authored and exported by an identified Container `0.6.0` toolchain (`@aikdna/kdna-cli@0.47.1` or its exact recorded release version).
+1. **Creation & Export** — Bytes are authored and exported by an identified Container `0.6.0` toolchain (`@aikdna/kdna-cli@0.47.3` or its exact recorded release version).
 2. **Core Admission** — Public `@aikdna/kdna-core` admits the exact bytes (`status: "accepted"`, `reason: null`, verified container checksums when present).
 3. **Selective Read Disclosure** — Public `@aikdna/kdna-read` discloses `catalog` and `exact_selection` under explicit per-call local permission (`--allow-read`).
 4. **Human Preview** — A human reviewer opens and inspects the work in desktop **KDNA Reader** (macOS Apple Silicon; hosted Web Reader is permanently closed) or via plain-text `kdna review` / `kdna read --format human`.
@@ -24,9 +24,9 @@ Steps 2, 3, and 4 are independent observations. Passing `kdna validate` or runni
   - `human-writing-system` `v1.0.1` (`Apache-2.0`, bilingual `zh-CN` & `en`, 22 judgments)
   - `code-review-system` `v1.0.2` (`Apache-2.0`, bilingual `zh-CN` & `en`, 22 judgments)
 - **Active Toolchain & Offline CI Harness:**
-  - Live public CLI: `@aikdna/kdna-cli@0.47.1` (Container `0.6.0`, Payload `kdna.payload.judgment/0.5.1`, Core `kdna.core/0.8.2`, Canonical IR `kdna.canonical-ir/0.6.1`, Read `kdna.read/0.7.0-candidate`).
-  - Self-contained offline CI harness in this repository (`vendor/`): pins `@aikdna/kdna-core@0.37.12`, `@aikdna/kdna-read@0.13.6`, `@aikdna/kdna-cli@0.47.1`, `cbor-x@1.6.9`, and `fast-uri@3.1.9` for deterministic offline auditing (`npm run audit`, `npm run audit:read`, `npm test`).
-- **Desktop Distribution Boundary:** Desktop **KDNA Reader** (`v0.3.4 build 30`, macOS Apple Silicon) ships with only the built-in bilingual *KDNA Whitepaper* (`v1.0.2`) and opens any local public or password-protected `.kdna` file completely offline without signing in. Hosted Web Reader is permanently closed; non-Mac users consume `.kdna` works via `@aikdna/kdna-cli@0.47.1`, `@aikdna/kdna-mcp-server@0.8.6`, or `/explore/*` pages.
+  - Live public CLI: `@aikdna/kdna-cli@0.47.3` (Container `0.6.0`, Payload `kdna.payload.judgment/0.5.1`, Core `kdna.core/0.8.2`, Canonical IR `kdna.canonical-ir/0.6.1`, Read `kdna.read/0.7.0-candidate`).
+  - Self-contained offline CI harness in this repository (`vendor/`): pins `@aikdna/kdna-core@0.37.13`, `@aikdna/kdna-read@0.13.7`, `@aikdna/kdna-cli@0.47.3`, `cbor-x@1.6.9`, and `fast-uri@3.1.9` for deterministic offline auditing (`npm run audit`, `npm run audit:read`, `npm test`).
+- **Desktop Distribution Boundary:** Desktop **KDNA Reader** (`v0.3.7 build 33`, macOS Apple Silicon) ships with only the built-in bilingual *KDNA Whitepaper* (`v1.0.2`) and opens any local public or password-protected `.kdna` file completely offline without signing in. Hosted Web Reader is permanently closed; non-Mac users consume `.kdna` works via `@aikdna/kdna-cli@0.47.3`, `@aikdna/kdna-mcp-server@0.8.8`, or `/explore/*` pages.
 - **Withdrawn Historical Entries:** Early pre-`0.6.0` references (`@aikdna/laozi-wuwei@0.1.1`, `@aikdna/epictetus-control-and-character@0.1.1`, `@aikdna/verification-scope@0.1.5`) remain withdrawn from the public surface and index; their historical rebuild notes remain in [`docs/creating-laozi-and-epictetus-kdna.md`](./creating-laozi-and-epictetus-kdna.md) and [`evidence/README.md`](../evidence/README.md).
 
 ## 3. Non-Negotiable Integrity Rules

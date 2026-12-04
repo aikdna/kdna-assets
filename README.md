@@ -1,6 +1,6 @@
 # `kdna-assets` — Public KDNA Reference Works
 
-[Website](https://aikdna.com) · [Download KDNA Reader (EN)](https://aikdna.com/en/downloads) · [下载 KDNA Reader (中文)](https://aikdna.com/zh/downloads) · [Reader Releases (`aikdna/kdna-reader-releases`)](https://github.com/aikdna/kdna-reader-releases) · [Protocol (`aikdna/kdna`)](https://github.com/aikdna/kdna) · [CLI (`aikdna/kdna-cli`)](https://github.com/aikdna/kdna-cli) · [Skills (`aikdna/kdna-skills`)](https://github.com/aikdna/kdna-skills)
+[Website](https://aikdna.com) · [Download KDNA Reader (EN)](https://aikdna.com/en/downloads) · [下载 KDNA Reader (中文)](https://aikdna.com/zh/downloads) · [Reader Releases (`aikdna/kdna-reader-releases`)](https://github.com/aikdna/kdna-reader-releases) · [Protocol (`aikdna/kdna`)](https://github.com/aikdna/kdna) · [CLI (`aikdna/kdna-cli`)](https://github.com/aikdna/kdna-cli) · [Skills (`aikdna/kdna-skills`)](https://github.com/aikdna/kdna-skills) · [KDNA Work](https://github.com/aikdna/kdna-work)
 
 Public repository for openly licensed `.kdna` judgment works, reproducible provenance records, version evolution notes, and current container/Read conformance checks.
 
@@ -27,34 +27,34 @@ Our first official public demonstration `.kdna` judgment work, authored by KDNA 
 #### Read & Download Locally
 
 - **Open `.kdna` Format & CLI:** Permanently account-free offline verification and selective reading (`@aikdna/kdna-cli`).
-- **KDNA Reader for macOS (`0.3.4 build 30`, Apple Silicon, Apple Notarized, `中文 / English` & `Light / Dark` UI):** [https://aikdna.com/en/downloads](https://aikdna.com/en/downloads) · [https://aikdna.com/zh/downloads](https://aikdna.com/zh/downloads) · GitHub Releases mirror & SHA-256: [`aikdna/kdna-reader-releases`](https://github.com/aikdna/kdna-reader-releases) (permanently free: opens the built-in bilingual *KDNA Whitepaper* and any local public or password-protected `.kdna` file offline without signing in; optional free `KDNA ID` unlocks multi-tab side-by-side comparison only)
+- **KDNA Reader for macOS (`0.3.7 build 33`, Apple Silicon, Apple Notarized, `中文 / English` & `Light / Dark` UI):** [https://aikdna.com/en/downloads](https://aikdna.com/en/downloads) · [https://aikdna.com/zh/downloads](https://aikdna.com/zh/downloads) · GitHub Releases mirror & SHA-256: [`aikdna/kdna-reader-releases`](https://github.com/aikdna/kdna-reader-releases) (permanently free: opens the built-in bilingual *KDNA Whitepaper* and any local public or password-protected `.kdna` file offline without signing in; optional free `AIKDNA ID` unlocks multi-tab side-by-side comparison only)
 - **Direct `.kdna` Downloads:**
   - Chinese `v1.0.2` (`zh-CN`): [https://aikdna.com/downloads/whitepaper/v1.0.2/kdna-whitepaper-1.0.2.zh-CN.kdna](https://aikdna.com/downloads/whitepaper/v1.0.2/kdna-whitepaper-1.0.2.zh-CN.kdna)
   - English `v1.0.2` (`en`): [https://aikdna.com/downloads/whitepaper/v1.0.2/kdna-whitepaper-1.0.2.en.kdna](https://aikdna.com/downloads/whitepaper/v1.0.2/kdna-whitepaper-1.0.2.en.kdna)
 - **GitHub Release (`kdna-whitepaper-1.0.2`):** [https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-1.0.2](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-1.0.2)
 
-#### Inspect & Selectively Read via `@aikdna/kdna-cli@0.47.1` (macOS / Windows / Linux)
+#### Inspect & Selectively Read via `@aikdna/kdna-cli@0.47.3` (macOS / Windows / Linux)
 
 ```sh
 # 1. Verify container structure, digests, checksums.json, and system checks
-npx -y @aikdna/kdna-cli@0.47.1 validate \
+npx -y @aikdna/kdna-cli@0.47.3 validate \
   references/public/kdna-whitepaper/kdna-whitepaper-1.0.2.en.kdna \
   --system --format human
 
 # 2. Browse the 45-question catalog in plain text (< 1.0s)
-npx -y @aikdna/kdna-cli@0.47.1 read \
+npx -y @aikdna/kdna-cli@0.47.3 read \
   references/public/kdna-whitepaper/kdna-whitepaper-1.0.2.en.kdna \
   --mode catalog --allow-read --format human
 
 # 3. Read selected judgments in English human text with mandatory closure intact
-npx -y @aikdna/kdna-cli@0.47.1 read \
+npx -y @aikdna/kdna-cli@0.47.3 read \
   references/public/kdna-whitepaper/kdna-whitepaper-1.0.2.en.kdna \
   --mode exact_selection \
   --judgment-id judgment:work-itself,judgment:creation-restraint,judgment:safe-consumption \
   --allow-read --format human
 
 # 4. Emit closure-preserving compact JSON for AI Agent context windows
-npx -y @aikdna/kdna-cli@0.47.1 read \
+npx -y @aikdna/kdna-cli@0.47.3 read \
   references/public/kdna-whitepaper/kdna-whitepaper-1.0.2.en.kdna \
   --mode exact_selection \
   --judgment-id judgment:origins,judgment:work-itself \
@@ -74,7 +74,7 @@ Alongside the foundational *KDNA Whitepaper* `v1.0.2` stored in this repository,
 ## Repository Layout & Verification Boundaries
 
 - [`references/public/`](./references/public) — Openly licensed `.kdna` works distributed in this repository, each accompanied by its provenance notes, license declaration, and SHA-256 digest.
-- [`index/`](./index), [`src/`](./src) & [`tests/`](./tests) — Automated admission, `catalog` / `exact_selection` / `whole_asset` read checks, public-surface hygiene gates, and offline vendored dependency-pinning checks (for day-to-day CLI use run live `@aikdna/kdna-cli@0.47.1`; the repository's self-contained offline CI harness pins vendored `@aikdna/kdna-core@0.37.12`, `@aikdna/kdna-read@0.13.6`, and `@aikdna/kdna-cli@0.47.1`).
+- [`index/`](./index), [`src/`](./src) & [`tests/`](./tests) — Automated admission, `catalog` / `exact_selection` / `whole_asset` read checks, public-surface hygiene gates, and offline vendored dependency-pinning checks (for day-to-day CLI use run live `@aikdna/kdna-cli@0.47.3`; the repository's self-contained offline CI harness pins vendored `@aikdna/kdna-core@0.37.13`, `@aikdna/kdna-read@0.13.7`, and `@aikdna/kdna-cli@0.47.3`).
 - [`evidence/`](./evidence) — Allowlisted historical rebuild receipts retained for auditability and verified by `scripts/check-public-surface.mjs`.
 - [`brand/`](./brand) — Canonical KDNA Master/Micro optical SVG marks, `1024×1024` square avatar, and bilingual brand & trademark usage guidelines (Trademark Reserved; see [`brand/README.md`](./brand/README.md)).
 
