@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "kind": "kdna-current-index",
-  "updated": "2026-12-02T07:22:00.000Z",
+  "updated": "2026-12-04T13:27:56.135Z",
   "repository": "https://github.com/aikdna/kdna-assets",
   "listing_policy": "AIKDNA reference display only. Listing does not imply endorsement, correctness, quality, expertise, protocol approval, or official truth.",
   "assets": [
@@ -157,5 +157,5 @@
     }
   ],
   "clusters": [],
-  "toolchain_binding_sha256": "42eef0d6ad2b51a5b15b22fc3fcbb1c631d18d8a7687e2e8f8913f95bfee0471"
+  "toolchain_binding_sha256": "bd32aac3cb2cafa8959ed8e8fe521c4ad9041f7041897d88726d4ab09acd195e"
 }

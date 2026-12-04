@@ -80,6 +80,7 @@ const PUBLIC_REPO_NAMES = new Set([
   'kdna-skills',
   'kdna-assets',
   'kdna-reader-releases',
+  'kdna-work',
   'kdna-core-swift',
   'kdna-studio-swift',
   'kdna-app-shared',

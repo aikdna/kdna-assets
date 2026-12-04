@@ -3,27 +3,27 @@
   "packages": [
     {
       "name": "@aikdna/kdna-cli",
-      "version": "0.47.1",
-      "archive": "vendor/aikdna-kdna-cli-0.47.1.tgz",
-      "bytes": 151258,
-      "sha256": "0723090a2521d1d60428311a1a89f7dd682faa0782541f0fa8353990ecda52ba",
+      "version": "0.47.3",
+      "archive": "vendor/aikdna-kdna-cli-0.47.3.tgz",
+      "bytes": 151647,
+      "sha256": "a7055c3d242626d4152943fc71075178c5a278631ee600ff80c9624003fe8a70",
       "members": 22
     },
     {
       "name": "@aikdna/kdna-core",
-      "version": "0.37.12",
-      "archive": "vendor/aikdna-kdna-core-0.37.12.tgz",
-      "bytes": 768297,
-      "sha256": "55735b9fdcc2196e4c9382a4a6762c9dbba4c0204a057f084ac1826f45512484",
+      "version": "0.37.13",
+      "archive": "vendor/aikdna-kdna-core-0.37.13.tgz",
+      "bytes": 768696,
+      "sha256": "883e949fba6358885546712d1492e3f668201303761fb77ab587ada782d4f58f",
       "members": 325
     },
     {
       "name": "@aikdna/kdna-read",
-      "version": "0.13.6",
-      "archive": "vendor/aikdna-kdna-read-0.13.6.tgz",
-      "bytes": 346830,
-      "sha256": "ab6cfeb7dbc76e9a1854b2e963f8d6c6d1a21c85c929cc7666a467f06da69160",
-      "members": 99
+      "version": "0.13.7",
+      "archive": "vendor/aikdna-kdna-read-0.13.7.tgz",
+      "bytes": 350046,
+      "sha256": "dfb87766b6b78f606c8feff7311a1021bf9a0a3407101a57b18899746d1e412a",
+      "members": 102
     },
     {
       "name": "@noble/hashes",
@@ -122,45 +122,45 @@
     },
     {
       "path": "@aikdna/kdna-cli/README.md",
-      "bytes": 12453,
+      "bytes": 12828,
       "mode": 420,
-      "sha256": "5ef79259a63f27d1656efce53cd73e9f5b591d5e52546a93e79bf874a1c99d2a"
+      "sha256": "bb0f7c13338ec6fa2409ace300b955073562517d6e3a2de3dea5e264855932a5"
     },
     {
       "path": "@aikdna/kdna-cli/SECURITY.md",
-      "bytes": 5956,
+      "bytes": 5976,
       "mode": 420,
-      "sha256": "9c1d4c0bfe65b04f8ea6f553ba09ebd315b110b7506feb3b0cd89dcead0fc19f"
+      "sha256": "0a193cd2a9d2da181d392ecc57ca84c8f531f27c36effa700a4a28e0709b1034"
     },
     {
       "path": "@aikdna/kdna-cli/docs/asset-authorization.md",
       "bytes": 4505,
       "mode": 420,
-      "sha256": "cc0ceadbbb0d3f409703f1f41850cf7b094aa9891f0011d616a8ce529c926602"
+      "sha256": "31d15845bb55ce6723d320d6999c627a7c7cecdca7096935693191a5cebaaa75"
     },
     {
       "path": "@aikdna/kdna-cli/docs/authoring-field-reference.md",
       "bytes": 18380,
       "mode": 420,
-      "sha256": "9e3bb8d2173148297dac11139b8df84fce16e8de62552a077b0ecd6872c7cd5d"
+      "sha256": "5983e3cdd7462db718608f0dd45fc586c0180e71d62227725e17ddc8f59f9891"
     },
     {
       "path": "@aikdna/kdna-cli/docs/consumption-runtime.md",
-      "bytes": 6800,
+      "bytes": 6695,
       "mode": 420,
-      "sha256": "38b35d479a1e3e796064183164d86079c3d59ac729fe60927eff56c4ef757238"
+      "sha256": "009700b5f29771c24a8592c54cd32c8fe2e3ff07b277be88ed26d2aba3d3a051"
     },
     {
       "path": "@aikdna/kdna-cli/docs/native-delivery.md",
-      "bytes": 4097,
+      "bytes": 3920,
       "mode": 420,
-      "sha256": "f154c717df15d46c97d343968f7c12593257abf3adc1d0fa987d8949bda29b9b"
+      "sha256": "84e8ff568d56428f4ef621076a3375ad1c4c2d6f7fb4770651e2903cf4ae6f84"
     },
     {
       "path": "@aikdna/kdna-cli/examples/native-workflow.cjs",
       "bytes": 8194,
       "mode": 420,
-      "sha256": "93b70f3e304791fc8b657618c27344932c68e57407ca19bcae181271a7bf96f5"
+      "sha256": "e49c0150d3a177591fc96addfc8185eeb2449fb4e8c51dddb4e85b4c4b04722a"
     },
     {
       "path": "@aikdna/kdna-cli/examples/team-update/README.md",
@@ -178,13 +178,13 @@
       "path": "@aikdna/kdna-cli/package.json",
       "bytes": 3042,
       "mode": 420,
-      "sha256": "728fda1e2c155adcc321bb7e8006794ffaad1e56f65416d8f4279c4bfc6d23ef"
+      "sha256": "f850e67bf92cc772e460a30b99eabf83055bf64c592b29088a34a52294d3affc"
     },
     {
       "path": "@aikdna/kdna-cli/public-contract-binding.json",
       "bytes": 2277,
       "mode": 420,
-      "sha256": "24fda4a8a3373aa0a301c0bb06b9989e3db6a30299ba6f5a93acf46f0d609d68"
+      "sha256": "f21e8de43f8ab1ca31ec4b8e9dde1ae94d88722a04689b7be9356a0e731c0882"
     },
     {
       "path": "@aikdna/kdna-cli/src/authored-input.js",
@@ -218,15 +218,15 @@
     },
     {
       "path": "@aikdna/kdna-cli/src/protect.js",
-      "bytes": 21093,
+      "bytes": 21145,
       "mode": 420,
-      "sha256": "acf5a49ba56966547392dc3b5ddd6c384ace911831290dcb888788b988882177"
+      "sha256": "5e0cfa79f712907c9480f81ee3548943f18b255265cc0193ece9f59abdc8c8d4"
     },
     {
       "path": "@aikdna/kdna-cli/src/public-cli.js",
-      "bytes": 130568,
+      "bytes": 132089,
       "mode": 420,
-      "sha256": "b08d7b5f915e0fe4ae96de453c6236c9c5cfef13c3b386e2bed50995933ab627"
+      "sha256": "a89ddee7f2d4f26fa709e7c84e13726b92b6706faf9468ea7cc1e88ce2e2e75f"
     },
     {
       "path": "@aikdna/kdna-cli/src/source-input.js",
@@ -248,15 +248,15 @@
     },
     {
       "path": "@aikdna/kdna-core/README.md",
-      "bytes": 19396,
+      "bytes": 19438,
       "mode": 420,
-      "sha256": "cbaa21bdb8882ec9bb15e2b35844816ace0bda7583465ba5ba552ac09dff1140"
+      "sha256": "0bf1f2c10340dff1d552b80a991ddd86db1a764e44105e07a8abb2a6add34e34"
     },
     {
       "path": "@aikdna/kdna-core/package.json",
       "bytes": 10190,
       "mode": 420,
-      "sha256": "91c57a4985b00c4fdcc097d401fa414373c4b15965a57bddf2bb89d7085dd9f8"
+      "sha256": "de0e4b358b02ba289f03e93edff40b6ba8cffb883cd80c0a8501874a30024f9d"
     },
     {
       "path": "@aikdna/kdna-core/schema/agent-host-capabilities.schema.json",
@@ -812,9 +812,9 @@
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/browser-retained/plan.js",
-      "bytes": 5510,
+      "bytes": 5471,
       "mode": 420,
-      "sha256": "6fe09567d7b475a33b136b918c47a541745fd3dc519c195c06db6a586a50aeee"
+      "sha256": "12c6fc1e008f1113a9366779f3e0587cf244e97b3b9e80811f6aa6072e29921e"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/browser-retained/prepare.js",
@@ -850,7 +850,7 @@
       "path": "@aikdna/kdna-core/src/public-contract/browserwhole06/contract.json",
       "bytes": 11059,
       "mode": 420,
-      "sha256": "856391c9cebbec78704689bc5668a2fdb73b07e7dbfffcdfccc6f70c90c3e8e7"
+      "sha256": "96e6b6d8933d7b644e00dc2a3fe4e5199afcba1f3171fb05e91e99bd0afdc05d"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/browserwhole06/descriptor.json",
@@ -970,7 +970,7 @@
       "path": "@aikdna/kdna-core/src/public-contract/creation06/contract.json",
       "bytes": 25872,
       "mode": 420,
-      "sha256": "8d0b821a0417d1ec4f5af559ee216a57646a873498a3faf13dbff2d1ee4e0f46"
+      "sha256": "f0e72a8b111427dee5ebc876f9743c11a8a30390bf741e5e9be764496c062f7c"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/creation06/types.d.ts",
@@ -1060,7 +1060,7 @@
       "path": "@aikdna/kdna-core/src/public-contract/execution06/contract.json",
       "bytes": 26820,
       "mode": 420,
-      "sha256": "3021273faaba3a53638730af1f0ce3aa190f2c9033d93be417a0e2ef570733a6"
+      "sha256": "3d5697e97586ed88210970f71630259f2848910efc8e7ae5708758038f097da0"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/execution06/types.d.ts",
@@ -1108,7 +1108,7 @@
       "path": "@aikdna/kdna-core/src/public-contract/issuer-contract.generated.json",
       "bytes": 18779,
       "mode": 420,
-      "sha256": "36aede3c61f274e549ae7aed6eff525637a73b0a8ce3453965f8f06be14a9d40"
+      "sha256": "46ff053667e9e5215092fa3fa5207640e01255f14b23226ec12a51e825dbc36f"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/issuer-validators.generated.js",
@@ -1120,7 +1120,7 @@
       "path": "@aikdna/kdna-core/src/public-contract/key-grant-issuer-node.d.ts",
       "bytes": 4051,
       "mode": 420,
-      "sha256": "012416af26a7473b829df9658a50bf82400ae166cc8af843187d31a843d37a98"
+      "sha256": "04d4180b8afe5fe368f656dfe927013159bb0336519a572473ab4aa068219c35"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/key-grant-issuer-node.js",
@@ -1138,7 +1138,7 @@
       "path": "@aikdna/kdna-core/src/public-contract/migration06/contract.json",
       "bytes": 21657,
       "mode": 420,
-      "sha256": "46ad80c4c7f6e208d46bbbd74e38b1cbf1e70454682dc9382a1fe625f82d9d38"
+      "sha256": "e02d40bcf25d2d4558b953ed63c33726de8109af54cd4a9ffb0465045e2cbba1"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/migration06/types.d.ts",
@@ -1210,13 +1210,13 @@
       "path": "@aikdna/kdna-core/src/public-contract/package-set-contract.generated.json",
       "bytes": 11655,
       "mode": 420,
-      "sha256": "893646f87a10829d5bdaff7eaf0f3897f5f26a551ab2a368eca2f14bf25518bb"
+      "sha256": "bbefa607cb8824239f864bd93ce102ab99e5e45f28325e85eee57b61734f3e63"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/package-set-node.d.ts",
       "bytes": 5624,
       "mode": 420,
-      "sha256": "2878217860f8f46eabf93a7183607ebeec4a1033b14987d25cd5a57792946007"
+      "sha256": "eb603bddaa817d9d0f488847fbee83a03111b0d894f47d9988bbaa3380a40c5e"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/package-set-node.js",
@@ -1270,7 +1270,7 @@
       "path": "@aikdna/kdna-core/src/public-contract/packageset06/contract.json",
       "bytes": 25971,
       "mode": 420,
-      "sha256": "07eab266b6affecd0ebf66663c753dc23068fc0bf231de50e15e6f898eeb349e"
+      "sha256": "4669186af545191f321f290cc3e8e18fe92311440b916a5ed80674eeea4e6192"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/packageset06/read-api.d.ts",
@@ -1300,13 +1300,13 @@
       "path": "@aikdna/kdna-core/src/public-contract/protected-browser-contract/contract.json",
       "bytes": 9182,
       "mode": 420,
-      "sha256": "e188640e63961dcc1bdfa6e929493054382fbf55414c9fd36511dfafabd5c076"
+      "sha256": "836fbb547e4689a929775abdfc32025cf31a25c348d41290f0cb38461bc868d3"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/protected-browser-contract/descriptor.json",
       "bytes": 176,
       "mode": 420,
-      "sha256": "bf2b5db35be8a2d73f963fa6b9af2b74a16a565450df9f93d85b0f201ac8c328"
+      "sha256": "998a1a23803fea03feb81bcc36573c6163966229bc9c827a5c987fa4e4160f42"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/protected-browser-contract/types.d.ts",
@@ -1402,7 +1402,7 @@
       "path": "@aikdna/kdna-core/src/public-contract/protected-source-contract.generated.json",
       "bytes": 13969,
       "mode": 420,
-      "sha256": "c73922d2a7d41dbe534116251a348587ee86ca39b9c54ef915e2eb92e135fc54"
+      "sha256": "5994e44f3caa20ea04a6cccc8770c50d8af637baceb55fbac9c938e2d5b6b73c"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/protected-source-delivery.js",
@@ -1414,7 +1414,7 @@
       "path": "@aikdna/kdna-core/src/public-contract/protected-source-node.d.ts",
       "bytes": 10226,
       "mode": 420,
-      "sha256": "92fc8d2e9227fd9f4cd484ff53d2ec9109caa29667b584eda0f674c10a3e6f34"
+      "sha256": "f9222457ee95fa4ddccc320123a1eae983d746295e586f17c344c311d78b4baf"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/protected-source-node.js",
@@ -1462,7 +1462,7 @@
       "path": "@aikdna/kdna-core/src/public-contract/protection-contract.generated.json",
       "bytes": 65591,
       "mode": 420,
-      "sha256": "0fa2900847c1d2179f3f548d3e94a1637b4815a1df0c3e09fb008a657071834d"
+      "sha256": "b6122c556079f09fdd59b5f66d273a50719be0ed92ab021ac974d1571fc44dec"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/protection-crypto.js",
@@ -1498,7 +1498,7 @@
       "path": "@aikdna/kdna-core/src/public-contract/protection-node.d.ts",
       "bytes": 15822,
       "mode": 420,
-      "sha256": "39e183d32de399e153fa47072370409075fd6b25441617f362c76f34cbe4ef16"
+      "sha256": "436542f8a75a4ae2c459e1bfd85bb170ea34430b1b8a0a3c28437467d8bffd95"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/protection-node.js",
@@ -1594,7 +1594,7 @@
       "path": "@aikdna/kdna-core/src/public-contract/retained-browser06/contract.json",
       "bytes": 11298,
       "mode": 420,
-      "sha256": "7479794c59823f741aed3a6f75487a03bb14f253a7068f3977dc2ce1afcc69f0"
+      "sha256": "ca2da80762e34c56f185bc500f7a34fe4091e8edb8863a353aa7137a8fcaf247"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/retained-browser06/core-api.d.ts",
@@ -1628,9 +1628,9 @@
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/retained-plan.js",
-      "bytes": 5518,
+      "bytes": 5479,
       "mode": 420,
-      "sha256": "22a197fd7e4ce964d68bec1d99d09df15c7a7e9ed63462721d6fb07830ffa8a8"
+      "sha256": "fb04d784256e10a6647a3dcf18fc29072c2781b7e502911548f7d8b62ff31054"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/retained-sections-browser.d.ts",
@@ -1684,7 +1684,7 @@
       "path": "@aikdna/kdna-core/src/public-contract/retained/contract.json",
       "bytes": 28204,
       "mode": 420,
-      "sha256": "31d98c520af766f24bd7e6cd125cb3afc9f273a31a43cb3224236749514ec03c"
+      "sha256": "8341d84f6ab729a42e875c12d39367ca606d2b0a83ff667c0ac8e1c320cfffcb"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/retained/read-api.d.ts",
@@ -1882,7 +1882,7 @@
       "path": "@aikdna/kdna-core/src/public-contract/sectionbytes/contract.json",
       "bytes": 14738,
       "mode": 420,
-      "sha256": "09ab78869ebacc3f55567d453b206f98a53ea9a48b313999dce3f6724d5ac9f6"
+      "sha256": "72206bd77300c504d1043d20c00a7764c1baaf7eec1f22edda575ed4c4d5a5c8"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/sectionbytes/types.d.ts",
@@ -1948,7 +1948,7 @@
       "path": "@aikdna/kdna-core/src/public-contract/sections/contract.json",
       "bytes": 375511,
       "mode": 420,
-      "sha256": "7001537c50a460d196caca651ff37f9c6829721fadc7e152ab4e0274335456c5"
+      "sha256": "d1cc249d345f72d53dd5373d8674eb113399cff922018a0ff9bfc41fcb014a0b"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/sections/types.d.ts",
@@ -1964,9 +1964,9 @@
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/selected-context.generated.js",
-      "bytes": 2445,
+      "bytes": 3508,
       "mode": 420,
-      "sha256": "5ea0d9f7205cf721555682229a7f6148cd9f91638f5686884d739885be604473"
+      "sha256": "e170f899a7183f2b813f0981f5ba88e79e709eb30f97dac478c0b08e4e93ed03"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/semantic-admission.js",
@@ -2080,7 +2080,7 @@
       "path": "@aikdna/kdna-core/src/public-contract/source06/contract.json",
       "bytes": 26180,
       "mode": 420,
-      "sha256": "83aa2c67c8d077f308be72f61a90fb42661d156125505b848f29cb533b1804a8"
+      "sha256": "c07a050fa463da5f0ae1df5e53c2e507779b2841a8392397475c0236995cb412"
     },
     {
       "path": "@aikdna/kdna-core/src/public-contract/source06/types.d.ts",
@@ -2198,15 +2198,15 @@
     },
     {
       "path": "@aikdna/kdna-read/README.md",
-      "bytes": 17319,
+      "bytes": 18824,
       "mode": 420,
-      "sha256": "069ec8b317c68ee8c34d8246f0fca4301e28152e64caad3c124c87ac36fbfe8b"
+      "sha256": "5d78437336ac0c8e02bcadffbc33c989c9d1d6506edc7a8bf2f3245ea9c572c6"
     },
     {
       "path": "@aikdna/kdna-read/package.json",
-      "bytes": 4181,
+      "bytes": 4337,
       "mode": 420,
-      "sha256": "33570c327a621b76bbb5ad2a3c41a6636b59ff1cead22419190af76d07c9ebf0"
+      "sha256": "f598c06b61700e2b9b50284de00dd594c944900d98e61b766244e2d4bae605d6"
     },
     {
       "path": "@aikdna/kdna-read/schema/read-contract-0.3.schema.json",
@@ -2341,6 +2341,24 @@
       "sha256": "8e60495248f27c9e9fcc8f74db7c9a5210e566a26e75ead733b4ab6176c00e5b"
     },
     {
+      "path": "@aikdna/kdna-read/src/compact-view.d.ts",
+      "bytes": 2078,
+      "mode": 420,
+      "sha256": "a81c4871163c2ddafca58704e9d8afd6a478467ead111c1038e66f79b0cf68ec"
+    },
+    {
+      "path": "@aikdna/kdna-read/src/compact-view.js",
+      "bytes": 6421,
+      "mode": 420,
+      "sha256": "570b7bbf0616f0fa5a570c853c7a4d94b65b647f2566ebe40ae4f8bafd44077d"
+    },
+    {
+      "path": "@aikdna/kdna-read/src/compact-view.mjs",
+      "bytes": 78,
+      "mode": 420,
+      "sha256": "2323df493f798032b41c6a7dc98093094d97a19609b8d712811f77490fcc7581"
+    },
+    {
       "path": "@aikdna/kdna-read/src/declarations.js",
       "bytes": 428,
       "mode": 420,
@@ -2404,7 +2422,7 @@
       "path": "@aikdna/kdna-read/src/installation.generated.json",
       "bytes": 60,
       "mode": 420,
-      "sha256": "5abc19e1a7f81720e7a365ac76aa0c1d906979690da018a90cdd4fdf8af26590"
+      "sha256": "ac9bca75268ed2cedc61beae4dcc7009b3f5cca4bcaf10ea8171ef6fb06f1279"
     },
     {
       "path": "@aikdna/kdna-read/src/installation.js",
@@ -2452,7 +2470,7 @@
       "path": "@aikdna/kdna-read/src/package-set-contract.generated.json",
       "bytes": 4643,
       "mode": 420,
-      "sha256": "4fe44a11603f18d9d897f20b30657b889a99ab9309b8c69f0d41b2303c73739d"
+      "sha256": "47c0787d41be06d40071d16c0164dca82cde1eb573ff4afb2567b91d0af11ca5"
     },
     {
       "path": "@aikdna/kdna-read/src/package-set-host.js",
@@ -2504,9 +2522,9 @@
     },
     {
       "path": "@aikdna/kdna-read/src/project.js",
-      "bytes": 9731,
+      "bytes": 9702,
       "mode": 420,
-      "sha256": "3a2101ddddb5c737df6cf00180a20e6498ea22c3852b3923809b5ee89e2d6750"
+      "sha256": "f5a317178ea30055cf81b051b8f1db171049502d964e2216a666427a8bdc93dc"
     },
     {
       "path": "@aikdna/kdna-read/src/protected-browser-bridge.js",
@@ -2518,7 +2536,7 @@
       "path": "@aikdna/kdna-read/src/protected-browser-contract.json",
       "bytes": 176,
       "mode": 420,
-      "sha256": "bf2b5db35be8a2d73f963fa6b9af2b74a16a565450df9f93d85b0f201ac8c328"
+      "sha256": "998a1a23803fea03feb81bcc36573c6163966229bc9c827a5c987fa4e4160f42"
     },
     {
       "path": "@aikdna/kdna-read/src/protected-browser-delivery.js",
@@ -2558,9 +2576,9 @@
     },
     {
       "path": "@aikdna/kdna-read/src/protected-payload-project.js",
-      "bytes": 5892,
+      "bytes": 5863,
       "mode": 420,
-      "sha256": "2306944555002ba49c72eb73a2d6519029c692cf4963c1bda7a6d3efdbcaee1c"
+      "sha256": "167450dfc8f30831fb6f11ed0b0f3722a6d1acdc16e7c3006397bd07220d173c"
     },
     {
       "path": "@aikdna/kdna-read/src/protected-sections-browser.d.ts",
@@ -2608,7 +2626,7 @@
       "path": "@aikdna/kdna-read/src/protection-node.js",
       "bytes": 6339,
       "mode": 420,
-      "sha256": "b335adb850daaf773e84f530ec8b07a3ba9aa5cf8ee43047346b56a0f6a70791"
+      "sha256": "fd2dfc13d2271c63a3c5ed4e7201501c6831dd426694d68846a50800cbd85278"
     },
     {
       "path": "@aikdna/kdna-read/src/protection-node.mjs",
@@ -2690,9 +2708,9 @@
     },
     {
       "path": "@aikdna/kdna-read/src/sections-node.js",
-      "bytes": 13051,
+      "bytes": 13157,
       "mode": 420,
-      "sha256": "2d01a4afc64bb0e9877d0a1a601f55ea0a8dd90fe3354171da0017e972a45a6b"
+      "sha256": "01930deb4738dba095f9275dbfb5d77779715f142a03395489573db93da7f5a6"
     },
     {
       "path": "@aikdna/kdna-read/src/sections-node.mjs",
@@ -2704,13 +2722,13 @@
       "path": "@aikdna/kdna-read/src/sections/contract.json",
       "bytes": 375511,
       "mode": 420,
-      "sha256": "7001537c50a460d196caca651ff37f9c6829721fadc7e152ab4e0274335456c5"
+      "sha256": "d1cc249d345f72d53dd5373d8674eb113399cff922018a0ff9bfc41fcb014a0b"
     },
     {
       "path": "@aikdna/kdna-read/src/sections/generation-manifest.json",
       "bytes": 20201,
       "mode": 420,
-      "sha256": "d79ad02a2e3cd1f1dd67d299396ea6573f69f4ee994f018e868edc71ad828bba"
+      "sha256": "ab5d550e14862f5ee3892b6f466c42d3fda2e99d9a40b0ae4a5c6ca9c84ebc5a"
     },
     {
       "path": "@aikdna/kdna-read/src/sections/types.d.ts",
@@ -2726,9 +2744,9 @@
     },
     {
       "path": "@aikdna/kdna-read/src/selected-context.generated.js",
-      "bytes": 2445,
+      "bytes": 3508,
       "mode": 420,
-      "sha256": "5ea0d9f7205cf721555682229a7f6148cd9f91638f5686884d739885be604473"
+      "sha256": "e170f899a7183f2b813f0981f5ba88e79e709eb30f97dac478c0b08e4e93ed03"
     },
     {
       "path": "@aikdna/kdna-read/src/transport-contract.json",
@@ -2774,9 +2792,9 @@
     },
     {
       "path": "@aikdna/kdna-read/src/util.js",
-      "bytes": 8242,
+      "bytes": 8265,
       "mode": 420,
-      "sha256": "4e848a819ad7235171e23595a5f02f5808350d6fc7a6e613f02ec34d2793043e"
+      "sha256": "23f48c505193bfd2140cd7c1f211f7655bf17fec58cc410fadaa8612d45e0487"
     },
     {
       "path": "@noble/hashes/LICENSE",
