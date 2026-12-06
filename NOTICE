@@ -1,0 +1,12 @@
+KDNA Assets (kdna-assets)
+Copyright 2026 KDNA contributors
+
+This product includes software developed by the KDNA Team
+(https://github.com/aikdna).
+
+Repository code, validation scripts, schemas, and test tooling are licensed
+under the Apache License, Version 2.0 (see LICENSE). Individual `.kdna`
+reference works under `references/public/` carry their own explicit content
+licenses (such as CC BY 4.0) documented alongside each artifact. KDNA /
+AIKDNA names and marks in `brand/` are Trademark Reserved (All Rights
+Reserved) and are not licensed under Apache-2.0.

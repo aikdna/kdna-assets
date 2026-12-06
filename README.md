@@ -31,27 +31,12 @@ Our canonical official public demonstration `.kdna` judgment work, authored by K
 - **Repository Artifacts (`v2.1.0`):**
   - Chinese `v2.1.0` (`zh-CN`): [`references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.zh-CN.kdna`](./references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.zh-CN.kdna) ([`.sha256`](./references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.zh-CN.kdna.sha256))
   - English `v2.1.0` (`en`): [`references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna`](./references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna) ([`.sha256`](./references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna.sha256))
+- **Official GitHub Release (`kdna-whitepaper-2.1.0`):** [https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.1.0](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.1.0)
+- **Official Direct CDN Mirror (`dl.aikdna.com`, byte-identical & SHA-256 verified):**
+  - Latest manifest: [https://dl.aikdna.com/whitepaper/latest.json](https://dl.aikdna.com/whitepaper/latest.json)
+  - Chinese `v2.1.0` (`zh-CN`): [`kdna-whitepaper-2.1.0.zh-CN.kdna`](https://dl.aikdna.com/whitepaper/2.1.0/kdna-whitepaper-2.1.0.zh-CN.kdna) ([`.sha256`](https://dl.aikdna.com/whitepaper/2.1.0/kdna-whitepaper-2.1.0.zh-CN.kdna.sha256))
+  - English `v2.1.0` (`en`): [`kdna-whitepaper-2.1.0.en.kdna`](https://dl.aikdna.com/whitepaper/2.1.0/kdna-whitepaper-2.1.0.en.kdna) ([`.sha256`](https://dl.aikdna.com/whitepaper/2.1.0/kdna-whitepaper-2.1.0.en.kdna.sha256))
 - **Previous GitHub Release (`kdna-whitepaper-1.0.2`):** [https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-1.0.2](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-1.0.2)
-
-#### Release Staging Checklist (`kdna-whitepaper-2.1.0` — Maintainer Publication Step)
-
-After merging this preparation branch and passing all local/CI verification checks, publish the `kdna-whitepaper-2.1.0` GitHub Release with all four staged files attached:
-
-```sh
-# 1. Verify exact SHA-256 digests before tagging
-(cd references/public/kdna-whitepaper && shasum -a 256 -c kdna-whitepaper-2.1.0.zh-CN.kdna.sha256 kdna-whitepaper-2.1.0.en.kdna.sha256)
-
-# 2. Publish GitHub Release tag `kdna-whitepaper-2.1.0` (maintainer approval required)
-gh release create kdna-whitepaper-2.1.0 \
-  references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.zh-CN.kdna \
-  references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.zh-CN.kdna.sha256 \
-  references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna \
-  references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna.sha256 \
-  --title "AIKDNA Whitepaper v2.1.0 (zh-CN & en)" \
-  --notes-file references/public/kdna-whitepaper/README.md
-```
-
-Once the public CDN mirror bucket is provisioned, mirror the same four byte-identical files and verify their SHA-256 digests against the sidecars above.
 
 #### Inspect & Selectively Read via `@aikdna/kdna-cli` (macOS / Windows / Linux)
 
