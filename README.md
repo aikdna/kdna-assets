@@ -38,7 +38,7 @@ Our canonical official public demonstration `.kdna` judgment work, authored by K
 - **Official GitHub Release Fallback (`kdna-whitepaper-2.1.0`):** [https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.1.0](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.1.0)
 - **Previous GitHub Release (`kdna-whitepaper-1.0.2`):** [https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-1.0.2](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-1.0.2)
 
-#### Inspect & Selectively Read via `@aikdna/kdna-cli@0.47.5` (macOS / Windows / Linux)
+#### Inspect & Selectively Read via `@aikdna/kdna-cli@0.47.7` (macOS / Windows / Linux)
 
 ```sh
 # 0. Optional standalone download & SHA-256 check via primary mirror dl.aikdna.com
@@ -49,36 +49,41 @@ curl -fsSLO https://dl.aikdna.com/whitepaper/2.1.0/kdna-whitepaper-2.1.0.en.kdna
 shasum -a 256 -c kdna-whitepaper-2.1.0.en.kdna.sha256
 
 # 1. Verify container structure, digests, checksums.json, and system checks
-npx -y @aikdna/kdna-cli@0.47.5 validate \
+npx -y @aikdna/kdna-cli@0.47.7 validate \
   references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna \
   --system --format human
 
-# 2. Single-call bounded orientation across sections, catalog, worldview, value_order & conflicts
-npx -y @aikdna/kdna-cli@0.47.5 read \
+# 2. Run read-only craft & transitive-closure health diagnostics
+npx -y @aikdna/kdna-cli@0.47.7 lint \
+  references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna \
+  --allow-read --format human
+
+# 3. Single-call bounded orientation across sections, catalog, worldview, value_order & conflicts
+npx -y @aikdna/kdna-cli@0.47.7 read \
   references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna \
   --mode overview --allow-read --format human
 
-# 3. Browse the 40-question catalog in plain text (< 1.0s)
-npx -y @aikdna/kdna-cli@0.47.5 read \
+# 4. Browse the 40-question catalog in plain text (< 1.0s)
+npx -y @aikdna/kdna-cli@0.47.7 read \
   references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna \
   --mode catalog --allow-read --format human
 
-# 4. Read selected judgments in English human text with mandatory closure intact
-npx -y @aikdna/kdna-cli@0.47.5 read \
+# 5. Read selected judgments in English human text with mandatory closure intact
+npx -y @aikdna/kdna-cli@0.47.7 read \
   references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna \
   --mode exact_selection \
   --judgment-id judgment:work-itself,judgment:worth-authoring,judgment:safe-consumption \
   --allow-read --format human
 
-# 5. Emit closure-preserving compact JSON (with Tier-0 floor-preserving budget degradation)
-npx -y @aikdna/kdna-cli@0.47.5 read \
+# 6. Emit closure-preserving compact JSON (with Tier-0 floor-preserving budget degradation)
+npx -y @aikdna/kdna-cli@0.47.7 read \
   references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna \
   --mode exact_selection \
   --judgment-id judgment:origins,judgment:work-itself \
   --allow-read --compact --budget-strategy degrade
 
-# 6. Expand one deferred example or source record on demand
-npx -y @aikdna/kdna-cli@0.47.5 read \
+# 7. Expand one deferred example or source record on demand
+npx -y @aikdna/kdna-cli@0.47.7 read \
   references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna \
   --expand-target example:origins --allow-read --format human
 ```
@@ -96,7 +101,7 @@ Alongside the foundational *AIKDNA Whitepaper* `v2.1.0` stored in this repositor
 ## Repository Layout & Verification Boundaries
 
 - [`references/public/`](./references/public) — Openly licensed `.kdna` works distributed in this repository, each accompanied by its provenance notes, license declaration, and SHA-256 digest.
-- [`index/`](./index), [`src/`](./src) & [`tests/`](./tests) — Automated admission, `catalog` / `exact_selection` / `whole_asset` read checks, public-surface hygiene gates, and offline vendored dependency-pinning checks (for day-to-day CLI use run live `@aikdna/kdna-cli@0.47.5`; the repository's self-contained offline CI harness pins vendored `@aikdna/kdna-core@0.37.13`, `@aikdna/kdna-read@0.13.7`, and `@aikdna/kdna-cli@0.47.3`).
+- [`index/`](./index), [`src/`](./src) & [`tests/`](./tests) — Automated admission, `catalog` / `exact_selection` / `whole_asset` read checks, public-surface hygiene gates, and offline vendored dependency-pinning checks (for day-to-day CLI use run live `@aikdna/kdna-cli@0.47.7` (`validate`, `lint`, `read`, `diff`, `activate`); the repository's self-contained offline CI harness pins vendored `@aikdna/kdna-core@0.37.13`, `@aikdna/kdna-read@0.13.7`, and `@aikdna/kdna-cli@0.47.3`).
 - [`evidence/`](./evidence) — Allowlisted historical rebuild receipts retained for auditability and verified by `scripts/check-public-surface.mjs`.
 - [`brand/`](./brand) — Canonical KDNA Master/Micro optical SVG marks, `1024×1024` square avatar, and bilingual brand & trademark usage guidelines (Trademark Reserved; see [`brand/README.md`](./brand/README.md)).
 
