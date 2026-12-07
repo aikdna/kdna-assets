@@ -31,39 +31,56 @@ Our canonical official public demonstration `.kdna` judgment work, authored by K
 - **Repository Artifacts (`v2.1.0`):**
   - Chinese `v2.1.0` (`zh-CN`): [`references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.zh-CN.kdna`](./references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.zh-CN.kdna) ([`.sha256`](./references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.zh-CN.kdna.sha256))
   - English `v2.1.0` (`en`): [`references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna`](./references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna) ([`.sha256`](./references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna.sha256))
-- **Official GitHub Release (`kdna-whitepaper-2.1.0`):** [https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.1.0](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.1.0)
-- **Official Direct CDN Mirror (`dl.aikdna.com`, byte-identical & SHA-256 verified):**
+- **Official Direct CDN Mirror (`dl.aikdna.com`, primary byte-identical download & SHA-256 verified):**
   - Latest manifest: [https://dl.aikdna.com/whitepaper/latest.json](https://dl.aikdna.com/whitepaper/latest.json)
   - Chinese `v2.1.0` (`zh-CN`): [`kdna-whitepaper-2.1.0.zh-CN.kdna`](https://dl.aikdna.com/whitepaper/2.1.0/kdna-whitepaper-2.1.0.zh-CN.kdna) ([`.sha256`](https://dl.aikdna.com/whitepaper/2.1.0/kdna-whitepaper-2.1.0.zh-CN.kdna.sha256))
   - English `v2.1.0` (`en`): [`kdna-whitepaper-2.1.0.en.kdna`](https://dl.aikdna.com/whitepaper/2.1.0/kdna-whitepaper-2.1.0.en.kdna) ([`.sha256`](https://dl.aikdna.com/whitepaper/2.1.0/kdna-whitepaper-2.1.0.en.kdna.sha256))
+- **Official GitHub Release Fallback (`kdna-whitepaper-2.1.0`):** [https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.1.0](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.1.0)
 - **Previous GitHub Release (`kdna-whitepaper-1.0.2`):** [https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-1.0.2](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-1.0.2)
 
-#### Inspect & Selectively Read via `@aikdna/kdna-cli` (macOS / Windows / Linux)
+#### Inspect & Selectively Read via `@aikdna/kdna-cli@0.47.5` (macOS / Windows / Linux)
 
 ```sh
+# 0. Optional standalone download & SHA-256 check via primary mirror dl.aikdna.com
+# (Manifest: https://dl.aikdna.com/whitepaper/latest.json | GitHub Release fallback:
+#  https://github.com/aikdna/kdna-assets/releases/download/kdna-whitepaper-2.1.0/kdna-whitepaper-2.1.0.en.kdna)
+curl -fsSLO https://dl.aikdna.com/whitepaper/2.1.0/kdna-whitepaper-2.1.0.en.kdna
+curl -fsSLO https://dl.aikdna.com/whitepaper/2.1.0/kdna-whitepaper-2.1.0.en.kdna.sha256
+shasum -a 256 -c kdna-whitepaper-2.1.0.en.kdna.sha256
+
 # 1. Verify container structure, digests, checksums.json, and system checks
-npx -y @aikdna/kdna-cli@0.47.3 validate \
+npx -y @aikdna/kdna-cli@0.47.5 validate \
   references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna \
   --system --format human
 
-# 2. Browse the 40-question catalog in plain text (< 1.0s)
-npx -y @aikdna/kdna-cli@0.47.3 read \
+# 2. Single-call bounded orientation across sections, catalog, worldview, value_order & conflicts
+npx -y @aikdna/kdna-cli@0.47.5 read \
+  references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna \
+  --mode overview --allow-read --format human
+
+# 3. Browse the 40-question catalog in plain text (< 1.0s)
+npx -y @aikdna/kdna-cli@0.47.5 read \
   references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna \
   --mode catalog --allow-read --format human
 
-# 3. Read selected judgments in English human text with mandatory closure intact
-npx -y @aikdna/kdna-cli@0.47.3 read \
+# 4. Read selected judgments in English human text with mandatory closure intact
+npx -y @aikdna/kdna-cli@0.47.5 read \
   references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna \
   --mode exact_selection \
   --judgment-id judgment:work-itself,judgment:worth-authoring,judgment:safe-consumption \
   --allow-read --format human
 
-# 4. Emit closure-preserving compact JSON for AI Agent context windows
-npx -y @aikdna/kdna-cli@0.47.3 read \
+# 5. Emit closure-preserving compact JSON (with Tier-0 floor-preserving budget degradation)
+npx -y @aikdna/kdna-cli@0.47.5 read \
   references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna \
   --mode exact_selection \
   --judgment-id judgment:origins,judgment:work-itself \
-  --allow-read --compact
+  --allow-read --compact --budget-strategy degrade
+
+# 6. Expand one deferred example or source record on demand
+npx -y @aikdna/kdna-cli@0.47.5 read \
+  references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna \
+  --expand-target example:origins --allow-read --format human
 ```
 
 ### 2. Companion Domain Exemplar Judgment Systems (`Apache-2.0`)
@@ -79,7 +96,7 @@ Alongside the foundational *AIKDNA Whitepaper* `v2.1.0` stored in this repositor
 ## Repository Layout & Verification Boundaries
 
 - [`references/public/`](./references/public) — Openly licensed `.kdna` works distributed in this repository, each accompanied by its provenance notes, license declaration, and SHA-256 digest.
-- [`index/`](./index), [`src/`](./src) & [`tests/`](./tests) — Automated admission, `catalog` / `exact_selection` / `whole_asset` read checks, public-surface hygiene gates, and offline vendored dependency-pinning checks (for day-to-day CLI use run live `@aikdna/kdna-cli`; the repository's self-contained offline CI harness pins vendored `@aikdna/kdna-core@0.37.13`, `@aikdna/kdna-read@0.13.7`, and `@aikdna/kdna-cli@0.47.3`).
+- [`index/`](./index), [`src/`](./src) & [`tests/`](./tests) — Automated admission, `catalog` / `exact_selection` / `whole_asset` read checks, public-surface hygiene gates, and offline vendored dependency-pinning checks (for day-to-day CLI use run live `@aikdna/kdna-cli@0.47.5`; the repository's self-contained offline CI harness pins vendored `@aikdna/kdna-core@0.37.13`, `@aikdna/kdna-read@0.13.7`, and `@aikdna/kdna-cli@0.47.3`).
 - [`evidence/`](./evidence) — Allowlisted historical rebuild receipts retained for auditability and verified by `scripts/check-public-surface.mjs`.
 - [`brand/`](./brand) — Canonical KDNA Master/Micro optical SVG marks, `1024×1024` square avatar, and bilingual brand & trademark usage guidelines (Trademark Reserved; see [`brand/README.md`](./brand/README.md)).
 
