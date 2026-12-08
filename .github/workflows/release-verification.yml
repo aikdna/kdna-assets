@@ -3,6 +3,12 @@ name: release-verification
 on:
   release:
     types: [published]
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Release tag to verify (lightweight or annotated)"
+        required: true
+        type: string
 
 permissions:
   contents: read
@@ -10,18 +16,18 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    if: ${{ !github.event.release.draft && !github.event.release.prerelease }}
+    if: ${{ github.event_name == 'workflow_dispatch' || (!github.event.release.draft && !github.event.release.prerelease) }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: ${{ github.event.release.tag_name }}
+          ref: ${{ inputs.release_tag || github.event.release.tag_name }}
       - name: Assert HEAD matches release tag
         env:
-          RELEASE_TAG: ${{ github.event.release.tag_name }}
+          RELEASE_TAG: ${{ inputs.release_tag || github.event.release.tag_name }}
         run: |
-          TAG_REF=$(git rev-parse --verify "refs/tags/${RELEASE_TAG}" 2>/dev/null || echo '')
+          TAG_REF=$(git rev-parse --verify "refs/tags/${RELEASE_TAG}^{commit}" 2>/dev/null || echo '')
           HEAD_REF=$(git rev-parse HEAD)
-          test "$TAG_REF" = "$HEAD_REF" || {
+          test -n "$TAG_REF" && test "$TAG_REF" = "$HEAD_REF" || {
             echo "HEAD ($HEAD_REF) does not match tag ${RELEASE_TAG} ($TAG_REF)"
             exit 1
           }

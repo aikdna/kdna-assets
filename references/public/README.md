@@ -1,12 +1,12 @@
 # Public reference asset entries
 
-**This directory hosts `@aikdna/kdna-whitepaper` (`zh-CN`, `v1.0.2`) and `@aikdna/kdna-whitepaper-en` (`en`, `v1.0.2`), the official Chinese and native equivalent English `.kdna` editions of *KDNA Whitepaper* (`《KDNA白皮书》`) authored by 张零 (`Zhang Ling` / `actor:zhangling`) under `CC-BY-4.0`.** Asset publication here is selective and Owner-approved.
+**This directory hosts `@aikdna/kdna-whitepaper` (`zh-CN`, `v2.1.0`) and `@aikdna/kdna-whitepaper-en` (`en`, `v2.1.0`), the canonical official Chinese and native equivalent English `.kdna` editions of *AIKDNA Whitepaper* (`《AIKDNA白皮书》`, 40 judgments) authored by 张零 (`Zhang Ling` / `actor:zhangling`) under `CC-BY-4.0`.** Asset publication here is selective and Owner-approved.
 
 - [`kdna-whitepaper/`](./kdna-whitepaper/) —
-  - `@aikdna/kdna-whitepaper` `1.0.2` (`kdna-whitepaper-1.0.2.zh-CN.kdna`, `2,725,359` bytes, SHA-256 `e344944a53f8d4bb2ca40a8d42bcd3c104e3067bfa92dce99e327cbc5aed40aa`, `.sha256`, creator `张零`),
-  - `@aikdna/kdna-whitepaper-en` `1.0.2` (`kdna-whitepaper-1.0.2.en.kdna`, `2,843,386` bytes, SHA-256 `6da515820eed210508d72a4ddbf68f7052cb180afe592c64e85e9a3fbb60c49e`, `.sha256`, creator `Zhang Ling`),
-  - preserved `1.0.1` editions (`kdna-whitepaper-1.0.1.zh-CN.kdna`, `2,595,031` bytes; `kdna-whitepaper-1.0.1.en.kdna`, `2,711,958` bytes) retained alongside `1.0.2` for explicit `kdna diff` verification (`@aikdna/kdna-cli@0.47.3`),
-  - shared `LICENSE` (`CC-BY-4.0`, `Copyright (c) 2026 张零 (Zhang Ling / zhangling)`) and `README.md`, native container `0.6.0` / payload `0.5.1` (superseding the withdrawn `1.0.0` Chinese-only release).
+  - `@aikdna/kdna-whitepaper` `2.1.0` (`kdna-whitepaper-2.1.0.zh-CN.kdna`, `3,983,067` bytes, SHA-256 `d62152e349ead0380d2becaac28a70cab787623e8f57daab984d650355d2ed24`, `.sha256`, creator `张零`),
+  - `@aikdna/kdna-whitepaper-en` `2.1.0` (`kdna-whitepaper-2.1.0.en.kdna`, `4,056,299` bytes, SHA-256 `16fce819610990dfb9a01000804ca241728098878120cfe6d9f90adc35640c3b`, `.sha256`, creator `Zhang Ling`),
+  - preserved `1.0.2` and `1.0.1` editions retained alongside `2.1.0` for explicit `kdna diff` verification (`@aikdna/kdna-cli@0.47.7`),
+  - shared `LICENSE` (`CC-BY-4.0`, `Copyright (c) 2026 张零 (Zhang Ling / zhangling)`) and `README.md`, native container `0.6.0` / payload `0.5.1` (live public toolchain: `@aikdna/kdna-core@0.37.16`, `@aikdna/kdna-read@0.13.10`, `@aikdna/kdna-cli@0.47.7`, `@aikdna/kdna-mcp-server@0.8.11`).
 
 The three earlier entries — `laozi-wuwei/`,
 `epictetus-control-and-character/` and `verification-scope/` — remain withdrawn

@@ -6,7 +6,7 @@ This page defines the technical reception criteria and current status for openly
 
 A public reference work is received into `index/current.json` only after one identified toolchain graph completes all five steps in order:
 
-1. **Creation & Export** — Bytes are authored and exported by an identified Container `0.6.0` toolchain (`@aikdna/kdna-cli@0.47.3` or its exact recorded release version).
+1. **Creation & Export** — Bytes are authored and exported by an identified Container `0.6.0` toolchain (`@aikdna/kdna-cli@0.47.7` or its exact recorded release version).
 2. **Core Admission** — Public `@aikdna/kdna-core` admits the exact bytes (`status: "accepted"`, `reason: null`, verified container checksums when present).
 3. **Selective Read Disclosure** — Public `@aikdna/kdna-read` discloses `catalog` and `exact_selection` under explicit per-call local permission (`--allow-read`).
 4. **Human Preview** — A human reviewer opens and inspects the work in desktop **KDNA Reader** (macOS Apple Silicon; hosted Web Reader is permanently closed) or via plain-text `kdna review` / `kdna read --format human`.
@@ -14,19 +14,21 @@ A public reference work is received into `index/current.json` only after one ide
 
 Steps 2, 3, and 4 are independent observations. Passing `kdna validate` or running a synthetic fixture never substitutes for human review or licensing review.
 
-## 2. Current Active Status (`2026-12-02`)
+## 2. Current Active Status (`2026-12-08`)
 
 - **Indexed Repository Reference Works (`index/current.json`):**
-  - `@aikdna/kdna-whitepaper` (`zh-CN`, `v1.0.2`, `2,725,359` bytes, `CC-BY-4.0`, 45 judgments) — [`references/public/kdna-whitepaper/kdna-whitepaper-1.0.2.zh-CN.kdna`](../references/public/kdna-whitepaper/kdna-whitepaper-1.0.2.zh-CN.kdna)
-  - `@aikdna/kdna-whitepaper-en` (`en`, `v1.0.2`, `2,843,386` bytes, `CC-BY-4.0`, 45 judgments) — [`references/public/kdna-whitepaper/kdna-whitepaper-1.0.2.en.kdna`](../references/public/kdna-whitepaper/kdna-whitepaper-1.0.2.en.kdna)
-  - Both `v1.0.1` editions remain preserved alongside `v1.0.2` for explicit `kdna diff` verification and version-pinned links.
-- **Companion Domain Exemplars (Account-Free via `aikdna.com/en/explore/systems` & GitHub Releases):**
+  - `@aikdna/kdna-whitepaper` (`zh-CN`, `v2.1.0`, `3,983,067` bytes, `CC-BY-4.0`, 40 judgments) — [`references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.zh-CN.kdna`](../references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.zh-CN.kdna)
+  - `@aikdna/kdna-whitepaper-en` (`en`, `v2.1.0`, `4,056,299` bytes, `CC-BY-4.0`, 40 judgments) — [`references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna`](../references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna)
+  - Earlier `v1.0.1` and `v1.0.2` editions remain preserved alongside `v2.1.0` for explicit `kdna diff` verification and version-pinned links.
+- **Companion Domain Exemplars (Account-Free via `dl.aikdna.com/exemplars/latest.json`, `aikdna.com/en/explore/systems`, `kdnahub.com` & GitHub Releases):**
   - `human-writing-system` `v1.0.1` (`Apache-2.0`, bilingual `zh-CN` & `en`, 22 judgments)
   - `code-review-system` `v1.0.2` (`Apache-2.0`, bilingual `zh-CN` & `en`, 22 judgments)
+  - `fde-enterprise-ai-delivery` `v1.0.0` (`Apache-2.0`, bilingual `zh-CN` & `en`, 12 judgments)
+  - `production-release-gate` `v1.0.0` (`Apache-2.0`, bilingual `zh-CN` & `en`, 12 judgments)
 - **Active Toolchain & Offline CI Harness:**
-  - Live public CLI: `@aikdna/kdna-cli@0.47.3` (Container `0.6.0`, Payload `kdna.payload.judgment/0.5.1`, Core `kdna.core/0.8.2`, Canonical IR `kdna.canonical-ir/0.6.1`, Read `kdna.read/0.7.0-candidate`).
-  - Self-contained offline CI harness in this repository (`vendor/`): pins `@aikdna/kdna-core@0.37.13`, `@aikdna/kdna-read@0.13.7`, `@aikdna/kdna-cli@0.47.3`, `cbor-x@1.6.9`, and `fast-uri@3.1.9` for deterministic offline auditing (`npm run audit`, `npm run audit:read`, `npm test`).
-- **Desktop Distribution Boundary:** Desktop **KDNA Reader** (`v0.3.7 build 33`, macOS Apple Silicon) ships with only the built-in bilingual *KDNA Whitepaper* (`v1.0.2`) and opens any local public or password-protected `.kdna` file completely offline without signing in. Hosted Web Reader is permanently closed; non-Mac users consume `.kdna` works via `@aikdna/kdna-cli@0.47.3`, `@aikdna/kdna-mcp-server@0.8.8`, or `/explore/*` pages.
+  - Live public toolchain: `@aikdna/kdna-cli@0.47.7`, `@aikdna/kdna-core@0.37.16`, `@aikdna/kdna-read@0.13.10`, and `@aikdna/kdna-mcp-server@0.8.11` (Container `0.6.0`, Payload `kdna.payload.judgment/0.5.1`, Core `kdna.core/0.8.2`, Canonical IR `kdna.canonical-ir/0.6.1`, Read `kdna.read/0.7.0-candidate`).
+  - Self-contained offline CI harness in this repository (`vendor/`): pins immutable vendored tarballs declared in `package.json` for deterministic offline auditing (`npm run audit`, `npm run audit:read`, `npm test`).
+- **Desktop Distribution Boundary:** Desktop **KDNA Reader** (`v0.3.8 build 34`, `6.38 MB`, macOS Apple Silicon) ships with only the built-in bilingual *KDNA Whitepaper* (`v2.1.0`) and opens any local public or password-protected `.kdna` file completely offline without signing in. Hosted Web Reader is permanently closed; non-Mac users consume `.kdna` works via `@aikdna/kdna-cli@0.47.7`, `@aikdna/kdna-mcp-server@0.8.11`, or `/explore/*` pages.
 - **Withdrawn Historical Entries:** Early pre-`0.6.0` references (`@aikdna/laozi-wuwei@0.1.1`, `@aikdna/epictetus-control-and-character@0.1.1`, `@aikdna/verification-scope@0.1.5`) remain withdrawn from the public surface and index; their historical rebuild notes remain in [`docs/creating-laozi-and-epictetus-kdna.md`](./creating-laozi-and-epictetus-kdna.md) and [`evidence/README.md`](../evidence/README.md).
 
 ## 3. Non-Negotiable Integrity Rules
@@ -51,6 +53,6 @@ Steps 2, 3, and 4 are independent observations. Passing `kdna validate` or runni
 ## Related
 
 - [`README.md`](../README.md) — Current featured works, companion exemplars, and offline verification commands.
-- [`references/public/kdna-whitepaper/README.md`](../references/public/kdna-whitepaper/README.md) — *KDNA Whitepaper* `v1.0.2` coordinates and `1.0.0` → `1.0.1` → `1.0.2` evolution notes.
+- [`references/public/kdna-whitepaper/README.md`](../references/public/kdna-whitepaper/README.md) — *AIKDNA Whitepaper* `v2.1.0` coordinates and `1.0.0` → `1.0.1` → `1.0.2` → `2.0.0` → `2.1.0` evolution notes.
 - [`docs/collection-workspace.md`](./collection-workspace.md) — Offline adapter layout for separately supplied collections.
 - [`docs/creating-laozi-and-epictetus-kdna.md`](./creating-laozi-and-epictetus-kdna.md) — Retained historical archive note for withdrawn early references.

@@ -23,7 +23,7 @@
 | Protocol coordinate / 协议坐标 | Native container `0.6.0`; payload `kdna.payload.judgment` `0.5.1`; Core `kdna.core/0.8.2`; Canonical IR `kdna.canonical-ir/0.6.1`; Read `kdna.read/0.7.0-candidate` | Same exact `0.6.0` protocol tuple (`100%` structural isomorphism) |
 | Access & License / 访问与许可 | `public` (permanently account-free) · `CC-BY-4.0` (`repository_license_applies: false`) | `public` (permanently account-free) · `CC-BY-4.0` (`repository_license_applies: false`) |
 
-- **Tooling & offline graph / 公开 CLI 与仓库离线校验链:** Repository offline test harness vendors `@aikdna/kdna-core@0.37.13`, `@aikdna/kdna-read@0.13.7`, and `@aikdna/kdna-cli@0.47.3` (day-to-day users may use the latest published `@aikdna/kdna-cli`).
+- **Tooling & offline graph / 公开 CLI 与仓库离线校验链:** Live public toolchain is `@aikdna/kdna-cli@0.47.7`, `@aikdna/kdna-core@0.37.16`, `@aikdna/kdna-read@0.13.10`, and `@aikdna/kdna-mcp-server@0.8.11`; the repository's self-contained offline test harness uses pinned vendored tarballs under `vendor/` (see `package.json`).
 
 ---
 
@@ -35,7 +35,7 @@
 - **Repository Files (`v2.1.0`, account-free):**
   - Chinese `v2.1.0` (`zh-CN`): [`kdna-whitepaper-2.1.0.zh-CN.kdna`](./kdna-whitepaper-2.1.0.zh-CN.kdna) · [`kdna-whitepaper-2.1.0.zh-CN.kdna.sha256`](./kdna-whitepaper-2.1.0.zh-CN.kdna.sha256)
   - English `v2.1.0` (`en`): [`kdna-whitepaper-2.1.0.en.kdna`](./kdna-whitepaper-2.1.0.en.kdna) · [`kdna-whitepaper-2.1.0.en.kdna.sha256`](./kdna-whitepaper-2.1.0.en.kdna.sha256)
-- **GitHub Release Tag (planned publication coordinate):** `kdna-whitepaper-2.1.0` (previous `kdna-whitepaper-1.0.2` and `1.0.1` files remain preserved in this directory for explicit `kdna diff` inspection and version-pinned links).
+- **GitHub Release Tag (live):** [`kdna-whitepaper-2.1.0`](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.1.0) · **Zenodo DOI:** [`10.5281/zenodo.24942589`](https://zenodo.org/records/24942589) (Concept DOI `10.5281/zenodo.24942588`; previous `kdna-whitepaper-1.0.2` and `1.0.1` files remain preserved in this directory for explicit `kdna diff` inspection and version-pinned links).
 
 `KDNA Reader` is permanently free without usage limits (`中文 / English` UI, `Light / Dark` mode, local password unlock, and lossless `.kdna` export): both built-in bilingual *AIKDNA Whitepaper* editions and any local public or password-protected `.kdna` file open offline completely without signing in. Optional free `AIKDNA ID` sign-in unlocks multi-tab side-by-side comparison only.
 
@@ -45,21 +45,21 @@ Always start with `--mode catalog --format human`, then read only the judgment I
 
 ```sh
 # Validate container integrity, checksums.json, and system checks (Chinese & English v2.1.0)
-npx -y @aikdna/kdna-cli@0.47.3 validate references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.zh-CN.kdna --system --format human
-npx -y @aikdna/kdna-cli@0.47.3 validate references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna --system --format human
+npx -y @aikdna/kdna-cli@0.47.7 validate references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.zh-CN.kdna --system --format human
+npx -y @aikdna/kdna-cli@0.47.7 validate references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna --system --format human
 
 # Step 1: Browse the 40-issue catalog (< 1.0s)
-npx -y @aikdna/kdna-cli@0.47.3 read references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.zh-CN.kdna --mode catalog --allow-read --format human
-npx -y @aikdna/kdna-cli@0.47.3 read references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna --mode catalog --allow-read --format human
+npx -y @aikdna/kdna-cli@0.47.7 read references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.zh-CN.kdna --mode catalog --allow-read --format human
+npx -y @aikdna/kdna-cli@0.47.7 read references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna --mode catalog --allow-read --format human
 
 # Step 2: Selectively read specific judgments with mandatory closure intact
-npx -y @aikdna/kdna-cli@0.47.3 read references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.zh-CN.kdna \
+npx -y @aikdna/kdna-cli@0.47.7 read references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.zh-CN.kdna \
   --mode exact_selection --judgment-id judgment:origins,judgment:work-itself --allow-read --format human
-npx -y @aikdna/kdna-cli@0.47.3 read references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna \
+npx -y @aikdna/kdna-cli@0.47.7 read references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna \
   --mode exact_selection --judgment-id judgment:origins,judgment:work-itself --allow-read --format human
 
 # Compare 1.0.2 -> 2.1.0 explicitly before switching
-npx -y @aikdna/kdna-cli@0.47.3 diff \
+npx -y @aikdna/kdna-cli@0.47.7 diff \
   references/public/kdna-whitepaper/kdna-whitepaper-1.0.2.en.kdna \
   references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna \
   --format human
