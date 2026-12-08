@@ -107,7 +107,7 @@ Alongside the foundational *AIKDNA Whitepaper* `v2.1.0` stored in this repositor
 ## Repository Layout & Verification Boundaries
 
 - [`references/public/`](./references/public) — Openly licensed `.kdna` works distributed in this repository, each accompanied by its provenance notes, license declaration, and SHA-256 digest.
-- [`index/`](./index), [`src/`](./src) & [`tests/`](./tests) — Automated admission, `catalog` / `exact_selection` / `whole_asset` read checks, public-surface hygiene gates, and offline vendored dependency-pinning checks (for day-to-day CLI use run live `@aikdna/kdna-cli@0.47.7` (`validate`, `lint`, `read`, `diff`, `activate`); the repository's self-contained offline CI harness pins vendored `@aikdna/kdna-core@0.37.13`, `@aikdna/kdna-read@0.13.7`, and `@aikdna/kdna-cli@0.47.3`).
+- [`index/`](./index), [`src/`](./src) & [`tests/`](./tests) — Automated admission, `catalog` / `exact_selection` / `whole_asset` read checks, public-surface hygiene gates, and offline vendored dependency-pinning checks (for day-to-day public use run `@aikdna/kdna-cli@0.47.7` with `@aikdna/kdna-core@0.37.16`, `@aikdna/kdna-read@0.13.10`, and `@aikdna/kdna-mcp-server@0.8.11`; the repository's self-contained offline CI harness uses pinned vendored tarballs under `vendor/`, see `package.json`).
 - [`evidence/`](./evidence) — Allowlisted historical rebuild receipts retained for auditability and verified by `scripts/check-public-surface.mjs`.
 - [`brand/`](./brand) — Canonical KDNA Master/Micro optical SVG marks, `1024×1024` square avatar, and bilingual brand & trademark usage guidelines (Trademark Reserved; see [`brand/README.md`](./brand/README.md)).
 
