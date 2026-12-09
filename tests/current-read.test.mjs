@@ -86,12 +86,12 @@ test('public inventory keeps the historical reference rejections and records the
   assert.equal(original.assets.length,2,'the committed index must register @aikdna/kdna-whitepaper and @aikdna/kdna-whitepaper-en');
   const [wp,wpEn]=original.assets;
   assert.equal(wp.id,'@aikdna/kdna-whitepaper');
-  assert.equal(wp.version,'2.1.1');
+  assert.equal(wp.version,'2.1.2');
   assert.equal(wp.license.id,'CC-BY-4.0');
   assert.equal(wp.license.repository_license_applies,false);
   assert.equal(wp.creator.name,'张零');
   assert.equal(wpEn.id,'@aikdna/kdna-whitepaper-en');
-  assert.equal(wpEn.version,'2.1.1');
+  assert.equal(wpEn.version,'2.1.2');
   assert.equal(wpEn.license.id,'CC-BY-4.0');
   assert.equal(wpEn.license.repository_license_applies,false);
   assert.equal(wpEn.creator.name,'Zhang Ling');
