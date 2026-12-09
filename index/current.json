@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "kind": "kdna-current-index",
-  "updated": "2026-12-06T06:47:00.000Z",
+  "updated": "2026-12-09T06:45:00.000Z",
   "repository": "https://github.com/aikdna/kdna-assets",
   "listing_policy": "AIKDNA reference display only. Listing does not imply endorsement, correctness, quality, expertise, protocol approval, or official truth.",
   "assets": [
@@ -24,13 +24,13 @@
         "scope": "asset-content-and-distribution",
         "repository_license_applies": false
       },
-      "version": "2.1.0",
+      "version": "2.1.1",
       "digest": {
         "algorithm": "sha256",
-        "value": "d62152e349ead0380d2becaac28a70cab787623e8f57daab984d650355d2ed24"
+        "value": "33f547847a699728c188c4a91bd1075e112cdcecb4d9761ab7a4ed55de84509b"
       },
       "artifact": {
-        "path": "references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.zh-CN.kdna",
+        "path": "references/public/kdna-whitepaper/kdna-whitepaper-2.1.1.zh-CN.kdna",
         "media_type": "application/vnd.kdna.asset"
       },
       "evidence_claims": [],
@@ -42,22 +42,22 @@
         },
         {
           "path": "references/public/kdna-whitepaper/README.md",
-          "bytes": 10549,
-          "sha256": "a676447c2fe04d11ed082914c4a6eda59e04297fed7cd0bea59759109f59c7a5"
+          "bytes": 11622,
+          "sha256": "a9877f170b3dc8ae2d9be7b9696361238a52d231f74bd38caf49ab43f0a7f36c"
         },
         {
-          "path": "references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.zh-CN.kdna",
-          "bytes": 3983067,
-          "sha256": "d62152e349ead0380d2becaac28a70cab787623e8f57daab984d650355d2ed24"
+          "path": "references/public/kdna-whitepaper/kdna-whitepaper-2.1.1.zh-CN.kdna",
+          "bytes": 4254169,
+          "sha256": "33f547847a699728c188c4a91bd1075e112cdcecb4d9761ab7a4ed55de84509b"
         },
         {
-          "path": "references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.zh-CN.kdna.sha256",
+          "path": "references/public/kdna-whitepaper/kdna-whitepaper-2.1.1.zh-CN.kdna.sha256",
           "bytes": 99,
-          "sha256": "7708aa0e291e94c638c0dadfa9427e34a91e0c078c167a8311a32366ef53d912"
+          "sha256": "35d6f566f20bd85d69857c5c7b1b911cec77a6db764acebfb7a09cc5357082d4"
         }
       ],
       "observation": {
-        "checked_at": "2026-12-06T06:47:00.000Z",
+        "checked_at": "2026-12-09T06:45:00.000Z",
         "method": "public_node_adapter",
         "core": {
           "status": "accepted",
@@ -99,13 +99,13 @@
         "scope": "asset-content-and-distribution",
         "repository_license_applies": false
       },
-      "version": "2.1.0",
+      "version": "2.1.1",
       "digest": {
         "algorithm": "sha256",
-        "value": "16fce819610990dfb9a01000804ca241728098878120cfe6d9f90adc35640c3b"
+        "value": "03fca29bf303329f4ebb62a7a31d93d5fa01872cb712906afcffab58087fa686"
       },
       "artifact": {
-        "path": "references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna",
+        "path": "references/public/kdna-whitepaper/kdna-whitepaper-2.1.1.en.kdna",
         "media_type": "application/vnd.kdna.asset"
       },
       "evidence_claims": [],
@@ -117,22 +117,22 @@
         },
         {
           "path": "references/public/kdna-whitepaper/README.md",
-          "bytes": 10549,
-          "sha256": "a676447c2fe04d11ed082914c4a6eda59e04297fed7cd0bea59759109f59c7a5"
+          "bytes": 11622,
+          "sha256": "a9877f170b3dc8ae2d9be7b9696361238a52d231f74bd38caf49ab43f0a7f36c"
         },
         {
-          "path": "references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna",
-          "bytes": 4056299,
-          "sha256": "16fce819610990dfb9a01000804ca241728098878120cfe6d9f90adc35640c3b"
+          "path": "references/public/kdna-whitepaper/kdna-whitepaper-2.1.1.en.kdna",
+          "bytes": 4329432,
+          "sha256": "03fca29bf303329f4ebb62a7a31d93d5fa01872cb712906afcffab58087fa686"
         },
         {
-          "path": "references/public/kdna-whitepaper/kdna-whitepaper-2.1.0.en.kdna.sha256",
+          "path": "references/public/kdna-whitepaper/kdna-whitepaper-2.1.1.en.kdna.sha256",
           "bytes": 96,
-          "sha256": "218fbb0023415dc697e684e7d5b25117a24e6636da9ee794690e606b3296c67b"
+          "sha256": "ac13195434e20cbc55aec2fd93d6dd3b7af92f34ffa2129217fbbf1b24561888"
         }
       ],
       "observation": {
-        "checked_at": "2026-12-06T06:47:00.000Z",
+        "checked_at": "2026-12-09T06:45:00.000Z",
         "method": "public_node_adapter",
         "core": {
           "status": "accepted",
