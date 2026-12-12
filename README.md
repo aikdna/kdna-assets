@@ -50,34 +50,34 @@ shasum -a 256 -c kdna-whitepaper-2.1.2.en.kdna.sha256
 
 # 1. Verify container structure, digests, checksums.json, and system checks
 npx -y @aikdna/kdna-cli@0.47.7 validate \
-  references/public/kdna-whitepaper/kdna-whitepaper-2.1.1.en.kdna \
+  references/public/kdna-whitepaper/kdna-whitepaper-2.1.2.en.kdna \
   --system --format human
 
 # 2. Run read-only craft & transitive-closure health diagnostics
 npx -y @aikdna/kdna-cli@0.47.7 lint \
-  references/public/kdna-whitepaper/kdna-whitepaper-2.1.1.en.kdna \
+  references/public/kdna-whitepaper/kdna-whitepaper-2.1.2.en.kdna \
   --closure --allow-read --format human
 
 # 3. Single-call bounded orientation across sections, catalog, worldview, value_order & conflicts
 npx -y @aikdna/kdna-cli@0.47.7 read \
-  references/public/kdna-whitepaper/kdna-whitepaper-2.1.1.en.kdna \
+  references/public/kdna-whitepaper/kdna-whitepaper-2.1.2.en.kdna \
   --mode overview --allow-read --format human
 
 # 4. Browse the 40-question catalog in plain text (< 1.0s)
 npx -y @aikdna/kdna-cli@0.47.7 read \
-  references/public/kdna-whitepaper/kdna-whitepaper-2.1.1.en.kdna \
+  references/public/kdna-whitepaper/kdna-whitepaper-2.1.2.en.kdna \
   --mode catalog --allow-read --format human
 
 # 5. Read selected judgments in English human text with mandatory closure intact
 npx -y @aikdna/kdna-cli@0.47.7 read \
-  references/public/kdna-whitepaper/kdna-whitepaper-2.1.1.en.kdna \
+  references/public/kdna-whitepaper/kdna-whitepaper-2.1.2.en.kdna \
   --mode exact_selection \
   --judgment-id judgment:work-itself,judgment:worth-authoring,judgment:safe-consumption \
   --allow-read --format human
 
 # 6. Emit closure-preserving compact JSON (with Tier-0 floor-preserving budget degradation)
 npx -y @aikdna/kdna-cli@0.47.7 read \
-  references/public/kdna-whitepaper/kdna-whitepaper-2.1.1.en.kdna \
+  references/public/kdna-whitepaper/kdna-whitepaper-2.1.2.en.kdna \
   --mode exact_selection \
   --judgment-id judgment:origins,judgment:work-itself \
   --allow-read --compact --budget-strategy degrade
