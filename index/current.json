@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "kind": "kdna-current-index",
-  "updated": "2026-12-13T12:30:00.000Z",
+  "updated": "2026-12-15T13:34:19.795Z",
   "repository": "https://github.com/aikdna/kdna-assets",
   "listing_policy": "AIKDNA reference display only. Listing does not imply endorsement, correctness, quality, expertise, protocol approval, or official truth.",
   "assets": [
@@ -42,8 +42,8 @@
         },
         {
           "path": "references/public/kdna-whitepaper/README.md",
-          "bytes": 12557,
-          "sha256": "a65b639a0c022c91c3d0981dc395df37f2732627632ca57428834e953e9ebb54"
+          "bytes": 12539,
+          "sha256": "7ef8ffdfc58bd07fdad5b89564b233f2306bab59a97d9b756779473ce926d2de"
         },
         {
           "path": "references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.zh-CN.kdna",
@@ -57,7 +57,7 @@
         }
       ],
       "observation": {
-        "checked_at": "2026-12-13T12:30:00.000Z",
+        "checked_at": "2026-12-15T13:34:19.795Z",
         "method": "public_node_adapter",
         "core": {
           "status": "accepted",
@@ -117,8 +117,8 @@
         },
         {
           "path": "references/public/kdna-whitepaper/README.md",
-          "bytes": 12557,
-          "sha256": "a65b639a0c022c91c3d0981dc395df37f2732627632ca57428834e953e9ebb54"
+          "bytes": 12539,
+          "sha256": "7ef8ffdfc58bd07fdad5b89564b233f2306bab59a97d9b756779473ce926d2de"
         },
         {
           "path": "references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna",
@@ -132,7 +132,7 @@
         }
       ],
       "observation": {
-        "checked_at": "2026-12-13T12:30:00.000Z",
+        "checked_at": "2026-12-15T13:34:19.795Z",
         "method": "public_node_adapter",
         "core": {
           "status": "accepted",
@@ -157,5 +157,5 @@
     }
   ],
   "clusters": [],
-  "toolchain_binding_sha256": "bd32aac3cb2cafa8959ed8e8fe521c4ad9041f7041897d88726d4ab09acd195e"
+  "toolchain_binding_sha256": "25b6cd8b1e886eabe40bcd1c5ab30481f19884c961f3e3393106983205c3ff87"
 }

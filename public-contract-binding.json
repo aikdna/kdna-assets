@@ -18,46 +18,46 @@
   },
   "accepted_cli": {
     "name": "@aikdna/kdna-cli",
-    "version": "0.47.3"
+    "version": "0.47.9"
   },
   "accepted_core": {
-    "version": "0.37.13",
-    "tar_sha256": "883e949fba6358885546712d1492e3f668201303761fb77ab587ada782d4f58f"
+    "version": "0.37.17",
+    "tar_sha256": "f6e93b3ce71e5ded6a829ecb4badf2f29e7bc0e4bd724cc2dc60b884c3219c32"
   },
   "accepted_read": {
-    "version": "0.13.7",
-    "tar_sha256": "dfb87766b6b78f606c8feff7311a1021bf9a0a3407101a57b18899746d1e412a"
+    "version": "0.13.11",
+    "tar_sha256": "5ee855ddc5874a857091d2f0751b5f63326a0259135bace5f066b575a752ea9c"
   },
   "route_contracts": [
     {
       "file": "sections/contract.json",
-      "bytes": 375511,
-      "sha256": "d1cc249d345f72d53dd5373d8674eb113399cff922018a0ff9bfc41fcb014a0b"
+      "bytes": 378286,
+      "sha256": "95957de7f9b8d1b0a408701b200f095f5b015d650d12344f77c2caa699610841"
     },
     {
       "file": "sectionbytes/contract.json",
       "bytes": 14738,
-      "sha256": "72206bd77300c504d1043d20c00a7764c1baaf7eec1f22edda575ed4c4d5a5c8"
+      "sha256": "90b4da7184a101c66e0d6f0ed636c73fab50f74a76f3b242b129d76005b0dd4c"
     },
     {
       "file": "retained/contract.json",
       "bytes": 28204,
-      "sha256": "8341d84f6ab729a42e875c12d39367ca606d2b0a83ff667c0ac8e1c320cfffcb"
+      "sha256": "d4c16256a863f1be0eb35a6bc5c8046fff6034786152fae326154636b638ea9e"
     },
     {
       "file": "creation06/contract.json",
       "bytes": 25872,
-      "sha256": "f0e72a8b111427dee5ebc876f9743c11a8a30390bf741e5e9be764496c062f7c"
+      "sha256": "05c69f6d1251546340637a1dc799b4ac9a785ebad2ceba9f6d9a325ad49c56b3"
     },
     {
       "file": "source06/contract.json",
       "bytes": 26180,
-      "sha256": "c07a050fa463da5f0ae1df5e53c2e507779b2841a8392397475c0236995cb412"
+      "sha256": "b435110c055740b398ed3df807266224782a7f810073ac7d154b9b1a5389ec3d"
     },
     {
       "file": "migration06/contract.json",
       "bytes": 21657,
-      "sha256": "e02d40bcf25d2d4558b953ed63c33726de8109af54cd4a9ffb0465045e2cbba1"
+      "sha256": "e11ba6ccc88055afe3936726d843f37d84c938082b7a2e9474715b120dfe875f"
     }
   ],
   "component_semantics": {
@@ -69,27 +69,27 @@
   "packages": [
     {
       "name": "@aikdna/kdna-cli",
-      "version": "0.47.3",
-      "archive": "vendor/aikdna-kdna-cli-0.47.3.tgz",
-      "bytes": 151647,
-      "sha256": "a7055c3d242626d4152943fc71075178c5a278631ee600ff80c9624003fe8a70",
-      "members": 22
+      "version": "0.47.9",
+      "archive": "vendor/aikdna-kdna-cli-0.47.9.tgz",
+      "bytes": 329354,
+      "sha256": "3638fdd2be34fa7ac126a04737cd031082ce72e965d4ff246b66e30cfa2b60d0",
+      "members": 31
     },
     {
       "name": "@aikdna/kdna-core",
-      "version": "0.37.13",
-      "archive": "vendor/aikdna-kdna-core-0.37.13.tgz",
-      "bytes": 768696,
-      "sha256": "883e949fba6358885546712d1492e3f668201303761fb77ab587ada782d4f58f",
-      "members": 325
+      "version": "0.37.17",
+      "archive": "vendor/aikdna-kdna-core-0.37.17.tgz",
+      "bytes": 802439,
+      "sha256": "f6e93b3ce71e5ded6a829ecb4badf2f29e7bc0e4bd724cc2dc60b884c3219c32",
+      "members": 337
     },
     {
       "name": "@aikdna/kdna-read",
-      "version": "0.13.7",
-      "archive": "vendor/aikdna-kdna-read-0.13.7.tgz",
-      "bytes": 350046,
-      "sha256": "dfb87766b6b78f606c8feff7311a1021bf9a0a3407101a57b18899746d1e412a",
-      "members": 102
+      "version": "0.13.11",
+      "archive": "vendor/aikdna-kdna-read-0.13.11.tgz",
+      "bytes": 372208,
+      "sha256": "5ee855ddc5874a857091d2f0751b5f63326a0259135bace5f066b575a752ea9c",
+      "members": 103
     },
     {
       "name": "@noble/hashes",
@@ -164,7 +164,7 @@
       "members": 4
     }
   ],
-  "toolchain_files_sha256": "475547c4b84d8df359c9c47937626681e5e626c8a7aa39d77557cce7db6fa00d",
+  "toolchain_files_sha256": "80bc66c06be74e2ec26c6a28afd518765def293921e9e5792a6e6dca11ae6f06",
   "authority_limit": "Exact technical dependency coordinates. Whole admission, authorship, confirmation, reading permission, catalog-only versus body disclosure, actions, content quality and per-file licenses remain separate.",
   "component_semantics_digest": "sha256:37e857cc4e43f7283a51ee6abe1f6e8401803902e8dc47f6d14d712aa7d7b089"
 }
