@@ -1,3 +1,8 @@
+## Toolchain Alignment (`0.47.9` / `0.37.17` / `0.13.11`) — 2026-12-15
+
+- Upgrade the offline vendored toolchain and exact manifest graph (`vendor/`, `package.json`, `package-lock.json`, `toolchain-files.json`, `public-contract-binding.json`, and `index/current.json`) from `@aikdna/kdna-cli@0.47.3` / `@aikdna/kdna-core@0.37.13` / `@aikdna/kdna-read@0.13.7` to published `@aikdna/kdna-cli@0.47.9`, `@aikdna/kdna-core@0.37.17`, and `@aikdna/kdna-read@0.13.11` (`1,338` verified non-optional installed files), retaining all third-party vendored dependencies unchanged.
+- Align active documentation and tests (`README.md`, `docs/current-reception-criteria.md`, `references/public/README.md`, `references/public/kdna-whitepaper/README.md`, `tests/ci-leg-pin-policy.test.mjs`, and `tests/current-read.test.mjs`) with `@aikdna/kdna-cli@0.47.9`, `@aikdna/kdna-core@0.37.17`, `@aikdna/kdna-read@0.13.11`, and `@aikdna/kdna-mcp-server@0.9.1`, preserving all published `.kdna` artifacts, `.sha256` sidecars, and historical release verification records unchanged.
+
 ## Toolchain Alignment (`0.47.1` / `0.37.12` / `0.13.6`) — 2026-12-02
 
 - Upgrade vendored `@aikdna/kdna-cli` from `0.47.0` to published `0.47.1` (`vendor/aikdna-kdna-cli-0.47.1.tgz`, `package.json`, `package-lock.json`, `toolchain-files.json`, `public-contract-binding.json`, and `index/current.json`), retaining `@aikdna/kdna-core@0.37.12`, `@aikdna/kdna-read@0.13.6`, and `cbor-x@1.6.9`.

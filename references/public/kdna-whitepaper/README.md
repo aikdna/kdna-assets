@@ -23,7 +23,7 @@
 | Protocol coordinate / 协议坐标 | Native container `0.6.0`; payload `kdna.payload.judgment` `0.5.1`; Core `kdna.core/0.8.2`; Canonical IR `kdna.canonical-ir/0.6.1`; Read `kdna.read/0.7.0-candidate` | Same exact `0.6.0` protocol tuple (`100%` structural isomorphism) |
 | Access & License / 访问与许可 | `public` (permanently account-free) · `CC-BY-4.0` (`repository_license_applies: false`) | `public` (permanently account-free) · `CC-BY-4.0` (`repository_license_applies: false`) |
 
-- **Tooling & offline graph / 公开 CLI 与仓库离线校验链:** Live public toolchain is `@aikdna/kdna-cli@0.47.8`, `@aikdna/kdna-core@0.37.16`, `@aikdna/kdna-read@0.13.10`, and `@aikdna/kdna-mcp-server@0.9.0`; the repository's self-contained offline test harness uses pinned vendored tarballs under `vendor/` (see `package.json`).
+- **Tooling & offline graph / 公开 CLI 与仓库离线校验链:** Live public toolchain and offline vendored test harness are aligned at `@aikdna/kdna-cli@0.47.9`, `@aikdna/kdna-core@0.37.17`, and `@aikdna/kdna-read@0.13.11` (companion MCP server: `@aikdna/kdna-mcp-server@0.9.1`; see `vendor/` and `package.json`).
 
 ---
 
@@ -46,24 +46,24 @@ Always start with `--mode catalog --format human`, then read only the judgment I
 
 ```sh
 # Validate container integrity, checksums.json, and system checks (Chinese & English v2.2.0)
-npx -y @aikdna/kdna-cli@0.47.8 validate references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.zh-CN.kdna --system --format human
-npx -y @aikdna/kdna-cli@0.47.8 validate references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna --system --format human
+npx -y @aikdna/kdna-cli@0.47.9 validate references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.zh-CN.kdna --system --format human
+npx -y @aikdna/kdna-cli@0.47.9 validate references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna --system --format human
 
 # Run read-only craft and mandatory-closure health diagnostics
-npx -y @aikdna/kdna-cli@0.47.8 lint references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna --closure --allow-read --format human
+npx -y @aikdna/kdna-cli@0.47.9 lint references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna --closure --allow-read --format human
 
 # Step 1: Browse the 44-issue catalog (< 1.0s)
-npx -y @aikdna/kdna-cli@0.47.8 read references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.zh-CN.kdna --mode catalog --allow-read --format human
-npx -y @aikdna/kdna-cli@0.47.8 read references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna --mode catalog --allow-read --format human
+npx -y @aikdna/kdna-cli@0.47.9 read references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.zh-CN.kdna --mode catalog --allow-read --format human
+npx -y @aikdna/kdna-cli@0.47.9 read references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna --mode catalog --allow-read --format human
 
 # Step 2: Selectively read specific judgments with mandatory closure intact
-npx -y @aikdna/kdna-cli@0.47.8 read references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.zh-CN.kdna \
+npx -y @aikdna/kdna-cli@0.47.9 read references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.zh-CN.kdna \
   --mode exact_selection --judgment-id judgment:origins,judgment:work-itself,judgment:organization-and-fde --allow-read --format human
-npx -y @aikdna/kdna-cli@0.47.8 read references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna \
+npx -y @aikdna/kdna-cli@0.47.9 read references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna \
   --mode exact_selection --judgment-id judgment:origins,judgment:work-itself,judgment:organization-and-fde --allow-read --format human
 
 # Compare 2.1.2 -> 2.2.0 explicitly before upgrading
-npx -y @aikdna/kdna-cli@0.47.8 diff \
+npx -y @aikdna/kdna-cli@0.47.9 diff \
   references/public/kdna-whitepaper/kdna-whitepaper-2.1.2.en.kdna \
   references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna \
   --format human
