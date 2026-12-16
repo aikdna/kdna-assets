@@ -5,8 +5,8 @@
 - [`kdna-whitepaper/`](./kdna-whitepaper/) —
   - `@aikdna/kdna-whitepaper` `2.2.0` (`kdna-whitepaper-2.2.0.zh-CN.kdna`, `5,270,315` bytes, SHA-256 `2edd8a43814ad7f2f4ff139721812471b8fc8cf9d30d1035cc2c9e1dd7116abb`, `.sha256`, creator `张零`),
   - `@aikdna/kdna-whitepaper-en` `2.2.0` (`kdna-whitepaper-2.2.0.en.kdna`, `5,354,792` bytes, SHA-256 `17e277c605223e3f90fd06a775d8f22fc4b7ce15da4ba94d2dce60d103f7f2dc`, `.sha256`, creator `Zhang Ling`),
-  - preserved `2.1.2`, `2.1.1`, `2.1.0`, `1.0.2`, and `1.0.1` editions retained alongside `2.2.0` for explicit `kdna diff` verification (`@aikdna/kdna-cli@0.47.9`),
-  - shared `LICENSE` (`CC-BY-4.0`, `Copyright (c) 2026 张零 (Zhang Ling / zhangling)`) and `README.md`, native container `0.6.0` / payload `0.5.1` (live public toolchain: `@aikdna/kdna-core@0.37.17`, `@aikdna/kdna-read@0.13.11`, `@aikdna/kdna-cli@0.47.9`, `@aikdna/kdna-mcp-server@0.9.1`).
+  - preserved `2.1.2`, `2.1.1`, `2.1.0`, `1.0.2`, and `1.0.1` editions retained alongside frozen `2.2.0` for explicit `kdna diff` verification (`@aikdna/kdna-cli@0.47.11`; target next release `v2.2.1` SHA-256 pending release publication fill-in),
+  - shared `LICENSE` (`CC-BY-4.0`, `Copyright (c) 2026 张零 (Zhang Ling / zhangling)`) and `README.md`, native container `0.6.0` / payload `0.5.1` (public launch toolchain: `@aikdna/kdna-core@0.37.17`, `@aikdna/kdna-read@0.13.11`, `@aikdna/kdna-cli@0.47.11`, `@aikdna/kdna-mcp-server@0.9.3`, PyPI `aikdna==0.9.1`; repository offline CI harness currently pins vendored `@aikdna/kdna-cli@0.47.9` until `0.47.11` is published to npm).
 
 The three earlier entries — `laozi-wuwei/`,
 `epictetus-control-and-character/` and `verification-scope/` — remain withdrawn
