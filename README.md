@@ -8,93 +8,91 @@ Public repository for openly licensed `.kdna` judgment works, reproducible prove
 
 ## Featured Public Judgment Work
 
-### 1. *AIKDNA Whitepaper* (`《AIKDNA白皮书》`) `v2.2.0` — Native Chinese & Equivalent English Editions
+### 1. *AIKDNA Whitepaper* (`《AIKDNA白皮书》`) `v2.2.1` — Native Chinese & Equivalent English Editions
 
-Our canonical official public demonstration `.kdna` judgment work, authored by KDNA originator **Zhang Ling (张零)**. Across **44 structured judgments** organized into 5 thematic sections (`#01–#09` Core Spine, `#10–#16` Judgment Anatomy, `#17–#25` Authoring, Provenance & Organizations, `#26–#37` Consumption, Safety & Evolution, `#38–#44` Ecosystem, Durability & Horizon), it explains why human choices, taste, and judgment deserve a file of their own, how `.kdna` complements Markdown, enterprise knowledge bases, AI wikis, and memory layers with a connected decision graph and mandatory brake closure, how individuals and frontline teams author and hand off living judgment files, how any Agent host consumes them safely across five universal principles, and how they evolve via explicit `kdna diff` revisions rather than silent overwrites.
+Our canonical official public demonstration `.kdna` judgment work, authored by KDNA originator **Zhang Ling (张零)**. Across **44 structured judgments** organized into 5 thematic sections (`#01–#09` Core Spine, `#10–#16` Judgment Anatomy, `#17–#25` Authoring, Provenance & Organizations, `#26–#37` Consumption, Safety & Evolution, `#38–#44` Ecosystem, Durability & Horizon), it explains why human choices, taste, and judgment deserve a file of their own, how `.kdna` complements Markdown, enterprise knowledge bases, AI wikis, and memory layers with a connected decision graph and mandatory brake closure, how individuals and frontline teams forge and hand off living judgment files through repeated practice, how any Agent host consumes them safely across five universal principles, and how they evolve via explicit `kdna diff` revisions rather than silent overwrites.
 
 | Field | Chinese Edition (`zh-CN`) | Native Equivalent English Edition (`en`) |
 | --- | --- | --- |
-| **Catalog & Asset ID** | `@aikdna/kdna-whitepaper` (`asset:kdna-whitepaper`) · `2.2.0` | `@aikdna/kdna-whitepaper-en` (`asset:kdna-whitepaper`) · `2.2.0` |
+| **Catalog & Asset ID** | `@aikdna/kdna-whitepaper` (`asset:kdna-whitepaper`) · `2.2.1` | `@aikdna/kdna-whitepaper-en` (`asset:kdna-whitepaper`) · `2.2.1` |
 | **Creator** | `张零` (`actor:zhangling`) | `Zhang Ling` (`actor:zhangling`) |
 | **Content License** | [`CC-BY-4.0`](https://creativecommons.org/licenses/by/4.0/) | [`CC-BY-4.0`](https://creativecommons.org/licenses/by/4.0/) |
-| **Judgments & Sections** | `44` structured judgments (`5` thematic sections), `68` relations, `7` conflict brakes, `6` exceptions, `42` examples, `8` revisions | `44` structured judgments (`5` thematic sections), `68` relations, `7` conflict brakes, `6` exceptions, `42` examples, `8` revisions |
-| **Artifact Path** | [`references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.zh-CN.kdna`](./references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.zh-CN.kdna) | [`references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna`](./references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna) |
-| **Size** | `5,270,315` bytes | `5,354,792` bytes |
-| **SHA-256** | `2edd8a43814ad7f2f4ff139721812471b8fc8cf9d30d1035cc2c9e1dd7116abb` | `17e277c605223e3f90fd06a775d8f22fc4b7ce15da4ba94d2dce60d103f7f2dc` |
+| **Judgments & Sections** | `44` structured judgments (`5` thematic sections), `68` relations, `7` conflict brakes, `6` exceptions, `42` examples, `9` revisions | `44` structured judgments (`5` thematic sections), `68` relations, `7` conflict brakes, `6` exceptions, `42` examples, `9` revisions |
+| **Artifact Path** | [`references/public/kdna-whitepaper/kdna-whitepaper-2.2.1.zh-CN.kdna`](./references/public/kdna-whitepaper/kdna-whitepaper-2.2.1.zh-CN.kdna) | [`references/public/kdna-whitepaper/kdna-whitepaper-2.2.1.en.kdna`](./references/public/kdna-whitepaper/kdna-whitepaper-2.2.1.en.kdna) |
+| **Size** | `5,328,835` bytes | `5,440,175` bytes |
+| **SHA-256** | `3173893dccceea709fcc646ccdb53431c3d706644056c92a102d2cdbaf7f552a` | `9c9ea5fd8228679e2ada5b19cad01a22f1d756d313582e0d27985da910c65ef3` |
 
-- **Target Next Release (`v2.2.1`):** Next incremental public Whitepaper release (`kdna-whitepaper-2.2.1.zh-CN.kdna` & `kdna-whitepaper-2.2.1.en.kdna`) — exact byte sizes and SHA-256 checksums are pending `2.2.1` release publication fill-in. Frozen `v2.2.0` artifacts and verified SHA-256 checksums above remain untouched in this repository and `index/current.json`.
-- **Release Notes, Provenance & `2.1.2` → `2.2.0` Evolution Summary:** [`references/public/kdna-whitepaper/README.md`](./references/public/kdna-whitepaper/README.md) (`1.0.1`, `1.0.2`, `2.1.0`, `2.1.1`, and `2.1.2` files remain preserved alongside `2.2.0` for explicit `kdna diff` comparison and version-pinned links).
+- **Release Notes, Provenance & `2.2.0` → `2.2.1` Evolution Summary:** [`references/public/kdna-whitepaper/README.md`](./references/public/kdna-whitepaper/README.md) (`1.0.1`, `1.0.2`, `2.1.0`, `2.1.1`, `2.1.2`, and `2.2.0` files remain preserved alongside `2.2.1` for explicit `kdna diff` comparison and version-pinned links).
 
 #### Read & Download Locally
 
 - **Open `.kdna` Format, CLI, MCP & Python SDK:** Permanently account-free offline verification and selective reading via `@aikdna/kdna-cli@0.47.11`, `@aikdna/kdna-mcp-server@0.9.3`, and PyPI `aikdna==0.9.1` (built on `@aikdna/kdna-core@0.37.17` & `@aikdna/kdna-read@0.13.11`).
-- **KDNA Reader `v0.3.11` for macOS (Apple Silicon, Apple Notarized, `中文 / English` & `Light / Dark` UI):** [https://aikdna.com/en/downloads](https://aikdna.com/en/downloads) · [https://aikdna.com/zh/downloads](https://aikdna.com/zh/downloads) · GitHub Releases mirror & SHA-256: [`aikdna/kdna-reader-releases`](https://github.com/aikdna/kdna-reader-releases) (permanently free: opens the built-in bilingual *AIKDNA Whitepaper* and any local public or password-protected `.kdna` file offline without signing in, and checks `dl.aikdna.com/whitepaper/latest.json` for Whitepaper updates including `v2.2.1` once published; optional free `AIKDNA ID` unlocks multi-tab side-by-side comparison only)
-- **KDNA Work `v0.2.1` (`Public preview` / `公开预览版`, `Apache-2.0`):** [https://kdnawork.com](https://kdnawork.com) · GitHub Releases & SHA-256: [`aikdna/kdna-work`](https://github.com/aikdna/kdna-work) (local-first desktop workspace with `.kdna` authoring and an embedded KDNA Reader; runs locally without signing in using your own LLM API keys or local Ollama)
-- **Repository Artifacts (`v2.2.0`, frozen & verified; `v2.2.1` SHA-256 pending release fill-in):**
-  - Chinese `v2.2.0` (`zh-CN`): [`references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.zh-CN.kdna`](./references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.zh-CN.kdna) ([`.sha256`](./references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.zh-CN.kdna.sha256))
-  - English `v2.2.0` (`en`): [`references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna`](./references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna) ([`.sha256`](./references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna.sha256))
+- **KDNA Reader `v0.3.11` for macOS (Apple Silicon, Apple Notarized, `中文 / English` & `Light / Dark` UI):** [https://aikdna.com/en/downloads](https://aikdna.com/en/downloads) · [https://aikdna.com/zh/downloads](https://aikdna.com/zh/downloads) · GitHub Releases mirror & SHA-256: [`aikdna/kdna-reader-releases`](https://github.com/aikdna/kdna-reader-releases) (permanently free: bundles bilingual *AIKDNA Whitepaper* `v2.2.1`, opens any local public or password-protected `.kdna` file offline without signing in, and checks `dl.aikdna.com/whitepaper/latest.json` for future Whitepaper updates; optional free `AIKDNA ID` unlocks multi-tab side-by-side comparison only)
+- **KDNA Work `v0.2.1` (`Public preview` / `公开预览版`, `Apache-2.0`):** [https://kdnawork.com](https://kdnawork.com) · GitHub Releases & SHA-256: [`aikdna/kdna-work`](https://github.com/aikdna/kdna-work) (local-first desktop workspace with `.kdna` authoring, bundled *AIKDNA Whitepaper* `v2.2.1`, and an embedded KDNA Reader; runs locally without signing in using your own LLM API keys or local Ollama)
+- **Repository Artifacts (`v2.2.1`, verified & indexed in `index/current.json`):**
+  - Chinese `v2.2.1` (`zh-CN`): [`references/public/kdna-whitepaper/kdna-whitepaper-2.2.1.zh-CN.kdna`](./references/public/kdna-whitepaper/kdna-whitepaper-2.2.1.zh-CN.kdna) ([`.sha256`](./references/public/kdna-whitepaper/kdna-whitepaper-2.2.1.zh-CN.kdna.sha256))
+  - English `v2.2.1` (`en`): [`references/public/kdna-whitepaper/kdna-whitepaper-2.2.1.en.kdna`](./references/public/kdna-whitepaper/kdna-whitepaper-2.2.1.en.kdna) ([`.sha256`](./references/public/kdna-whitepaper/kdna-whitepaper-2.2.1.en.kdna.sha256))
 - **Official Direct CDN Mirror (`dl.aikdna.com`, primary byte-identical download & SHA-256 verified):**
   - Latest manifest: [https://dl.aikdna.com/whitepaper/latest.json](https://dl.aikdna.com/whitepaper/latest.json)
-  - Chinese `v2.2.0` (`zh-CN`): [`kdna-whitepaper-2.2.0.zh-CN.kdna`](https://dl.aikdna.com/whitepaper/2.2.0/kdna-whitepaper-2.2.0.zh-CN.kdna) ([`.sha256`](https://dl.aikdna.com/whitepaper/2.2.0/kdna-whitepaper-2.2.0.zh-CN.kdna.sha256))
-  - English `v2.2.0` (`en`): [`kdna-whitepaper-2.2.0.en.kdna`](https://dl.aikdna.com/whitepaper/2.2.0/kdna-whitepaper-2.2.0.en.kdna) ([`.sha256`](https://dl.aikdna.com/whitepaper/2.2.0/kdna-whitepaper-2.2.0.en.kdna.sha256))
-- **Official GitHub Release Fallback (`kdna-whitepaper-2.2.0`; `kdna-whitepaper-2.2.1` pending release publish):** [https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.2.0](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.2.0)
-- **Previous GitHub Releases (`kdna-whitepaper-2.1.2`, `kdna-whitepaper-2.1.1`, `kdna-whitepaper-2.1.0`, `kdna-whitepaper-1.0.2`):** [`kdna-whitepaper-2.1.2`](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.1.2) · [`kdna-whitepaper-2.1.1`](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.1.1) · [`kdna-whitepaper-2.1.0`](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.1.0) · [`kdna-whitepaper-1.0.2`](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-1.0.2)
+  - Chinese `v2.2.1` (`zh-CN`): [`kdna-whitepaper-2.2.1.zh-CN.kdna`](https://dl.aikdna.com/whitepaper/2.2.1/kdna-whitepaper-2.2.1.zh-CN.kdna) ([`.sha256`](https://dl.aikdna.com/whitepaper/2.2.1/kdna-whitepaper-2.2.1.zh-CN.kdna.sha256))
+  - English `v2.2.1` (`en`): [`kdna-whitepaper-2.2.1.en.kdna`](https://dl.aikdna.com/whitepaper/2.2.1/kdna-whitepaper-2.2.1.en.kdna) ([`.sha256`](https://dl.aikdna.com/whitepaper/2.2.1/kdna-whitepaper-2.2.1.en.kdna.sha256))
+- **Official GitHub Release Fallback (`kdna-whitepaper-2.2.1`):** [https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.2.1](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.2.1)
+- **Previous GitHub Releases (`kdna-whitepaper-2.2.0`, `2.1.2`, `2.1.1`, `2.1.0`, `1.0.2`):** [`kdna-whitepaper-2.2.0`](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.2.0) · [`kdna-whitepaper-2.1.2`](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.1.2) · [`kdna-whitepaper-2.1.1`](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.1.1) · [`kdna-whitepaper-2.1.0`](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.1.0) · [`kdna-whitepaper-1.0.2`](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-1.0.2)
 
 #### Inspect & Selectively Read via `@aikdna/kdna-cli@0.47.11` (macOS / Windows / Linux)
 
 ```sh
 # 0. Optional standalone download & SHA-256 check via primary mirror dl.aikdna.com
 # (Manifest: https://dl.aikdna.com/whitepaper/latest.json | GitHub Release fallback:
-#  https://github.com/aikdna/kdna-assets/releases/download/kdna-whitepaper-2.2.0/kdna-whitepaper-2.2.0.en.kdna
-#  Substitute 2.2.1 once the 2.2.1 release and SHA-256 sidecars are published.)
-curl -fsSLO https://dl.aikdna.com/whitepaper/2.2.0/kdna-whitepaper-2.2.0.en.kdna
-curl -fsSLO https://dl.aikdna.com/whitepaper/2.2.0/kdna-whitepaper-2.2.0.en.kdna.sha256
-shasum -a 256 -c kdna-whitepaper-2.2.0.en.kdna.sha256
+#  https://github.com/aikdna/kdna-assets/releases/download/kdna-whitepaper-2.2.1/kdna-whitepaper-2.2.1.en.kdna)
+curl -fsSLO https://dl.aikdna.com/whitepaper/2.2.1/kdna-whitepaper-2.2.1.en.kdna
+curl -fsSLO https://dl.aikdna.com/whitepaper/2.2.1/kdna-whitepaper-2.2.1.en.kdna.sha256
+shasum -a 256 -c kdna-whitepaper-2.2.1.en.kdna.sha256
 
 # 1. Verify container structure, digests, checksums.json, and system checks
 npx -y @aikdna/kdna-cli@0.47.11 validate \
-  references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna \
+  references/public/kdna-whitepaper/kdna-whitepaper-2.2.1.en.kdna \
   --system --format human
 
 # 2. Run read-only craft & transitive-closure health diagnostics
 npx -y @aikdna/kdna-cli@0.47.11 lint \
-  references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna \
+  references/public/kdna-whitepaper/kdna-whitepaper-2.2.1.en.kdna \
   --closure --allow-read --format human
 
 # 3. Single-call bounded orientation across sections, catalog, worldview, value_order & conflicts
 npx -y @aikdna/kdna-cli@0.47.11 read \
-  references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna \
+  references/public/kdna-whitepaper/kdna-whitepaper-2.2.1.en.kdna \
   --mode overview --allow-read --format human
 
 # 4. Browse the 44-question catalog in plain text (< 1.0s)
 npx -y @aikdna/kdna-cli@0.47.11 read \
-  references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna \
+  references/public/kdna-whitepaper/kdna-whitepaper-2.2.1.en.kdna \
   --mode catalog --allow-read --format human
 
 # 5. Read selected judgments in English human text with mandatory closure intact
 npx -y @aikdna/kdna-cli@0.47.11 read \
-  references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna \
+  references/public/kdna-whitepaper/kdna-whitepaper-2.2.1.en.kdna \
   --mode exact_selection \
   --judgment-id judgment:work-itself,judgment:organization-and-fde,judgment:agent-consumption-principles \
   --allow-read --format human
 
 # 6. Emit closure-preserving compact JSON (with Tier-0 floor-preserving budget degradation)
 npx -y @aikdna/kdna-cli@0.47.11 read \
-  references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna \
+  references/public/kdna-whitepaper/kdna-whitepaper-2.2.1.en.kdna \
   --mode exact_selection \
   --judgment-id judgment:origins,judgment:work-itself \
   --allow-read --compact --budget-strategy degrade
 
-# 7. Compare 2.1.2 -> 2.2.0 explicitly before upgrading
+# 7. Compare 2.2.0 -> 2.2.1 explicitly before upgrading
 npx -y @aikdna/kdna-cli@0.47.11 diff \
-  references/public/kdna-whitepaper/kdna-whitepaper-2.1.2.en.kdna \
   references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna \
+  references/public/kdna-whitepaper/kdna-whitepaper-2.2.1.en.kdna \
   --format human
 ```
 
 ### 2. Companion Domain Exemplar Judgment Systems (`Apache-2.0`)
 
-Alongside the foundational *AIKDNA Whitepaper* `v2.2.0` stored in this repository, four bilingual (`zh-CN` & `en`) Container `0.6.0` domain exemplar judgment systems are published openly via `dl.aikdna.com` (manifest: [`https://dl.aikdna.com/exemplars/latest.json`](https://dl.aikdna.com/exemplars/latest.json)) and mirrored as GitHub Releases in this repository (account-free):
+Alongside the foundational *AIKDNA Whitepaper* `v2.2.1` stored in this repository, four bilingual (`zh-CN` & `en`) Container `0.6.0` domain exemplar judgment systems are published openly via `dl.aikdna.com` (manifest: [`https://dl.aikdna.com/exemplars/latest.json`](https://dl.aikdna.com/exemplars/latest.json)) and mirrored as GitHub Releases in this repository (account-free):
 
 - **Overview & Complete Artifact Table:** [English](https://aikdna.com/en/explore/systems) · [中文](https://aikdna.com/zh/explore/systems) · [Direct CDN Manifest (`latest.json`)](https://dl.aikdna.com/exemplars/latest.json)
 - **The "Human-Sounding Writing" Judgment System (`v1.0.1`, 22 judgments, `zh-CN` & `en` — with authored JSON, benchmark suite & case study):** [Case Study & Benchmark (EN)](https://aikdna.com/en/explore/human-writing) · [对比案例与实测数据（中文）](https://aikdna.com/zh/explore/human-writing) · [GitHub Release (`kdna-human-writing-system-1.0.1`)](https://github.com/aikdna/kdna-assets/releases/tag/kdna-human-writing-system-1.0.1)
@@ -111,7 +109,7 @@ Alongside the foundational *AIKDNA Whitepaper* `v2.2.0` stored in this repositor
 ## Repository Layout & Verification Boundaries
 
 - [`references/public/`](./references/public) — Openly licensed `.kdna` works distributed in this repository, each accompanied by its provenance notes, license declaration, and SHA-256 digest.
-- [`index/`](./index), [`src/`](./src) & [`tests/`](./tests) — Automated admission, `catalog` / `exact_selection` / `whole_asset` read checks, public-surface hygiene gates, and offline vendored dependency-pinning checks (public launch toolchain coordinates: `@aikdna/kdna-cli@0.47.11`, `@aikdna/kdna-core@0.37.17`, `@aikdna/kdna-read@0.13.11`, `@aikdna/kdna-mcp-server@0.9.3`, and PyPI `aikdna==0.9.1`; the repository's self-contained offline CI harness currently pins verified vendored tarballs under `vendor/` at `@aikdna/kdna-cli@0.47.9`, `@aikdna/kdna-core@0.37.17`, and `@aikdna/kdna-read@0.13.11`, see `package.json`, to be refreshed once `0.47.11` is live on npm).
+- [`index/`](./index), [`src/`](./src) & [`tests/`](./tests) — Automated admission, `catalog` / `exact_selection` / `whole_asset` read checks, public-surface hygiene gates, and offline vendored dependency-pinning checks (aligned with `@aikdna/kdna-cli@0.47.11`, `@aikdna/kdna-core@0.37.17`, `@aikdna/kdna-read@0.13.11`, `@aikdna/kdna-mcp-server@0.9.3`, and PyPI `aikdna==0.9.1`; the repository's self-contained offline CI harness pins the exact live npm tarballs under `vendor/` at `@aikdna/kdna-cli@0.47.11`, `@aikdna/kdna-core@0.37.17`, and `@aikdna/kdna-read@0.13.11`; see `package.json`).
 - [`evidence/`](./evidence) — Allowlisted historical rebuild receipts retained for auditability and verified by `scripts/check-public-surface.mjs`.
 - [`brand/`](./brand) — Canonical KDNA Master/Micro optical SVG marks, `1024×1024` square avatar, and bilingual brand & trademark usage guidelines (Trademark Reserved; see [`brand/README.md`](./brand/README.md)).
 
