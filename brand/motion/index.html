@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AIKDNA Brand Cube Motion — Canonical Preview</title>
+  <style>
+    :root {
+      --bg: #121316;
+      --panel: #1b1d22;
+      --ink: #f1f2f4;
+      --muted: #98a0ad;
+      --border: rgba(255, 255, 255, 0.12);
+      --accent: #ff9a61;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      grid-template-rows: 1fr auto;
+      background: var(--bg);
+      color: var(--ink);
+      font: 14px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+    }
+    .stage {
+      display: grid;
+      place-items: center;
+      padding: 32px;
+      position: relative;
+      transition: background 180ms ease;
+    }
+    .stage[data-surface="dark"] { background: #14161a; }
+    .stage[data-surface="light"] { background: #f6f5f2; }
+    .stage[data-surface="alpha-dark"],
+    .stage[data-surface="alpha-light"] {
+      background-color: #20232a;
+      background-image:
+        linear-gradient(45deg, #2b2f38 25%, transparent 25%),
+        linear-gradient(-45deg, #2b2f38 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #2b2f38 75%),
+        linear-gradient(-45deg, transparent 75%, #2b2f38 75%);
+      background-size: 28px 28px;
+      background-position: 0 0, 0 14px, 14px -14px, -14px 0;
+    }
+    canvas {
+      width: min(72vmin, 640px);
+      height: min(72vmin, 640px);
+      display: block;
+    }
+    .bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 20px;
+      background: var(--panel);
+      border-top: 1px solid var(--border);
+    }
+    button, select {
+      appearance: none;
+      background: #252830;
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font: inherit;
+      cursor: pointer;
+    }
+    button:hover, select:hover { border-color: var(--accent); }
+    input[type="range"] { flex: 1; min-width: 180px; accent-color: var(--accent); }
+    .meta {
+      font-variant-numeric: tabular-nums;
+      color: var(--muted);
+      min-width: 140px;
+      text-align: right;
+    }
+  </style>
+</head>
+<body>
+  <main class="stage" id="stage" data-surface="dark">
+    <canvas id="canvas"></canvas>
+  </main>
+  <footer class="bar">
+    <button id="toggle">Pause</button>
+    <select id="surface" aria-label="Theme and background">
+      <option value="dark">Dark Canvas (#14161a)</option>
+      <option value="light">Light Canvas (#f6f5f2)</option>
+      <option value="alpha-dark">Transparent (Light Ink for Dark Video)</option>
+      <option value="alpha-light">Transparent (Dark Ink for Light Video)</option>
+    </select>
+    <input id="scrub" type="range" min="0" max="12.82" step="0.01" value="0" />
+    <span class="meta" id="readout">0.00s · Scatter</span>
+    <button id="snap">Export 4K PNG</button>
+  </footer>
+  <script type="module">
+    import {
+      AIKDNA_CUBE_MOTION_TIMELINE,
+      drawBrandCubeFrame,
+      mountBrandCubeCanvas,
+    } from './aikdna-brand-cube-motion.mjs';
+
+    const stage = document.getElementById('stage');
+    const canvas = document.getElementById('canvas');
+    const toggleBtn = document.getElementById('toggle');
+    const surfaceSel = document.getElementById('surface');
+    const scrub = document.getElementById('scrub');
+    const readout = document.getElementById('readout');
+    const snapBtn = document.getElementById('snap');
+
+    scrub.max = String(AIKDNA_CUBE_MOTION_TIMELINE.loopDuration);
+    let playing = true;
+    let currentTheme = 'dark';
+
+    function actLabel(t) {
+      if (t < 1.44) return 'Act 1 · Plane';
+      if (t < 2.52) return 'Act 2 · Wave';
+      if (t < 3.56) return 'Act 3 · Fold Cube';
+      if (t < 5.00) return 'Act 4 · 3D Spin';
+      if (t < 6.32) return 'Act 5 · Logo Morph';
+      return 'Act 6 · Living Mark';
+    }
+
+    const controller = mountBrandCubeCanvas(canvas, {
+      theme: 'dark',
+      background: 'transparent',
+      autoplay: true,
+      onFrame(t) {
+        scrub.value = t.toFixed(2);
+        readout.textContent = `${t.toFixed(2)}s · ${actLabel(t)}`;
+      },
+    });
+
+    toggleBtn.addEventListener('click', () => {
+      playing = !playing;
+      toggleBtn.textContent = playing ? 'Pause' : 'Play';
+      playing ? controller.play() : controller.pause();
+    });
+
+    scrub.addEventListener('input', () => {
+      playing = false;
+      toggleBtn.textContent = 'Play';
+      controller.pause();
+      controller.seek(Number(scrub.value));
+    });
+
+    surfaceSel.addEventListener('change', () => {
+      const mode = surfaceSel.value;
+      stage.dataset.surface = mode;
+      currentTheme = mode === 'light' || mode === 'alpha-light' ? 'light' : 'dark';
+      controller.setOptions({ theme: currentTheme, background: 'transparent' });
+    });
+
+    snapBtn.addEventListener('click', () => {
+      const off = document.createElement('canvas');
+      off.width = 3840;
+      off.height = 2160;
+      const octx = off.getContext('2d');
+      drawBrandCubeFrame(octx, 3840, 2160, controller.getTime(), {
+        theme: currentTheme,
+        background: 'transparent',
+        artworkScale: 0.88,
+      });
+      const a = document.createElement('a');
+      a.href = off.toDataURL('image/png');
+      a.download = `aikdna-brand-cube-4k-${currentTheme}-${controller.getTime().toFixed(2)}s.png`;
+      a.click();
+    });
+  </script>
+</body>
+</html>

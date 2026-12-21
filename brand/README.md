@@ -64,6 +64,7 @@ While KDNA specifications and reference toolchains are licensed under `Apache-2.
 | [`kdna-mark-master-dark.svg`](./kdna-mark-master-dark.svg) | **Master Mark** | `≥ 48px` (dark UI, dark slides, dark hero) | Dark surfaces (`#17191c` / dark neutral) |
 | [`kdna-mark-micro.svg`](./kdna-mark-micro.svg) | **Micro / Optical Mark** | `16px–32px` (browser favicons, small UI badges) | Adaptive (`prefers-color-scheme: light / dark`) |
 | [`kdna-avatar-1024.png`](./kdna-avatar-1024.png) | **Master Mark Avatar** | `1024 × 1024` full-bleed `#ffffff` square (GitHub, social, circular crops) | Solid `#ffffff` with circular-safe padding |
+| [`motion/aikdna-brand-cube-motion.mjs`](./motion/aikdna-brand-cube-motion.mjs) | **5-Act Brand Cube Motion** | Web / Canvas / Slide / 4K alpha renderer (`motion/index.html`, `motion/render-4k-alpha.swift`) | Transparent, Dark (`#17191c`), or Light (`#ffffff`) |
 
 ---
 
