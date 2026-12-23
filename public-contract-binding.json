@@ -69,26 +69,26 @@
   "packages": [
     {
       "name": "@aikdna/kdna-cli",
-      "version": "0.47.11",
-      "archive": "vendor/aikdna-kdna-cli-0.47.11.tgz",
-      "bytes": 339306,
-      "sha256": "ed8a4fb45069c45f8d4ff987eb5ea085a44a488157990f84a0c418b1c55377dd",
+      "version": "0.48.0",
+      "archive": "vendor/aikdna-kdna-cli-0.48.0.tgz",
+      "bytes": 377269,
+      "sha256": "c4bc58684a26633daedf8f1dd8e18ee2f01d1f3fb86f4ac7348889773c0bcc0b",
       "members": 32
     },
     {
       "name": "@aikdna/kdna-core",
-      "version": "0.37.17",
-      "archive": "vendor/aikdna-kdna-core-0.37.17.tgz",
-      "bytes": 802439,
-      "sha256": "f6e93b3ce71e5ded6a829ecb4badf2f29e7bc0e4bd724cc2dc60b884c3219c32",
+      "version": "0.38.0",
+      "archive": "vendor/aikdna-kdna-core-0.38.0.tgz",
+      "bytes": 803197,
+      "sha256": "d5242bcdd9436024dfafb159054846a876b7a45438813e8daa89863619ecd0d8",
       "members": 337
     },
     {
       "name": "@aikdna/kdna-read",
-      "version": "0.13.11",
-      "archive": "vendor/aikdna-kdna-read-0.13.11.tgz",
-      "bytes": 372208,
-      "sha256": "5ee855ddc5874a857091d2f0751b5f63326a0259135bace5f066b575a752ea9c",
+      "version": "0.14.0",
+      "archive": "vendor/aikdna-kdna-read-0.14.0.tgz",
+      "bytes": 378132,
+      "sha256": "4db1f0d55a17f09e79199499fa68361dbf24baa3386479a37662d78fb426e19d",
       "members": 103
     },
     {
@@ -164,7 +164,7 @@
       "members": 4
     }
   ],
-  "toolchain_files_sha256": "d176328c74e74b2841304aa61e7b78e82de9bb44aa9cda72c7a97c92df4e1850",
+  "toolchain_files_sha256": "1c86f9e49a887a45b15df9f78150feecc97097f27af8d1c7198aa5841ab23357",
   "authority_limit": "Exact technical dependency coordinates. Whole admission, authorship, confirmation, reading permission, catalog-only versus body disclosure, actions, content quality and per-file licenses remain separate.",
   "component_semantics_digest": "sha256:37e857cc4e43f7283a51ee6abe1f6e8401803902e8dc47f6d14d712aa7d7b089"
 }

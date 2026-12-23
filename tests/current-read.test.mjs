@@ -308,9 +308,9 @@ test('public binding and archive receipts describe the exact stable native graph
     read:'kdna.read/0.7.0-candidate',
   });
   for(const [name,version] of [
-    ['@aikdna/kdna-core','0.37.17'],
-    ['@aikdna/kdna-read','0.13.11'],
-    ['@aikdna/kdna-cli','0.47.11'],
+    ['@aikdna/kdna-core','0.38.0'],
+    ['@aikdna/kdna-read','0.14.0'],
+    ['@aikdna/kdna-cli','0.48.0'],
   ]){
     const row=binding.packages.find(entry=>entry.name===name);
     assert.ok(row);
