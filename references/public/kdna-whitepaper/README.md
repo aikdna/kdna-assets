@@ -2,7 +2,7 @@
 
 `@aikdna/kdna-whitepaper` (`zh-CN`) and `@aikdna/kdna-whitepaper-en` (`en`) are the canonical public `.kdna` editions of **AIKDNA Whitepaper (`《AIKDNA白皮书》`)** at **`v2.2.2`**, authored by **张零 (Zhang Ling / `actor:zhangling`)** and published under **Creative Commons Attribution 4.0 International (`CC-BY-4.0`)**.
 
-`《AIKDNA白皮书》`（`v2.2.2`，同步提供原生中文版 `kdna-whitepaper-2.2.2.zh-CN.kdna` 与独立原生等义英文版 `kdna-whitepaper-2.2.2.en.kdna`）是由 **张零（`Zhang Ling` · `actor:zhangling`）** 独立署名并以 **`CC-BY-4.0`** 协议公开发布的官方示范判断文件（共 **44 题、5 个核心篇章、68 条语义关系、7 组显式冲突刹车、6 项条件例外、42 项示例、9 轮公开版本演进**）。作品从无限 Agent 时代为何以独立开放文件承载并持续锻造人类的选择、品味与判断出发，阐明 `.kdna` 如何与 Markdown、企业知识库、AI 维基和记忆层形成双层互补，系统说明五分钟核心主干、议题与品味结构、防“只给油门不给刹车”的闭包机制、组织前线交接与团队传承、多 Agent 消费五原则、离线本地密码保护、面向未来的分层治理与格式长寿承诺。
+`《AIKDNA白皮书》`（`v2.2.2`，同步提供原生中文版 `kdna-whitepaper-2.2.2.zh-CN.kdna` 与独立原生等义英文版 `kdna-whitepaper-2.2.2.en.kdna`）是由 **张零（`Zhang Ling` · `actor:zhangling`）** 独立署名并以 **`CC-BY-4.0`** 协议公开发布的官方示范判断文件（共 **44 题、5 个核心篇章、68 条语义关系、7 组显式冲突刹车、6 项条件例外、42 项示例、10 轮公开版本演进**）。作品从无限 Agent 时代为何以独立开放文件承载并持续锻造人类的选择、品味与判断出发，阐明 `.kdna` 如何与 Markdown、企业知识库、AI 维基和记忆层形成双层互补，系统说明五分钟核心主干、议题与品味结构、防“只给油门不给刹车”的闭包机制、组织前线交接与团队传承、多 Agent 消费五原则、离线本地密码保护、面向未来的分层治理与格式长寿承诺。
 
 ---
 
@@ -15,7 +15,7 @@
 | Creator / 创建者 | `张零` (`actor:zhangling`) | `Zhang Ling` (`actor:zhangling`) |
 | Publisher / 发布方 | AIKDNA (`https://aikdna.com`) | AIKDNA (`https://aikdna.com`) |
 | Asset version / 资产版本 | `2.2.2` (`judgment_version: 2.2.2`) | `2.2.2` (`judgment_version: 2.2.2`) |
-| Judgments & Chapters / 判题与篇章 | `44` structured judgments across `5` thematic sections (`#01–#09`, `#10–#16`, `#17–#25`, `#26–#37`, `#38–#44`), `68` relations, `7` conflict brakes, `6` exceptions, `42` examples, `9` revisions | `44` structured judgments across `5` thematic sections (`#01–#09`, `#10–#16`, `#17–#25`, `#26–#37`, `#38–#44`), `68` relations, `7` conflict brakes, `6` exceptions, `42` examples, `9` revisions |
+| Judgments & Chapters / 判题与篇章 | `44` structured judgments across `5` thematic sections (`#01–#09`, `#10–#16`, `#17–#25`, `#26–#37`, `#38–#44`), `68` relations, `7` conflict brakes, `6` exceptions, `42` examples, `10` revisions | `44` structured judgments across `5` thematic sections (`#01–#09`, `#10–#16`, `#17–#25`, `#26–#37`, `#38–#44`), `68` relations, `7` conflict brakes, `6` exceptions, `42` examples, `10` revisions |
 | Artifact / 资产文件 | `kdna-whitepaper-2.2.2.zh-CN.kdna` (`5,385,169` bytes) | `kdna-whitepaper-2.2.2.en.kdna` (`5,600,956` bytes) |
 | SHA-256 | `983dc6dde119cd71c23f4155b574f2ae766147090c4c2729de58ecdb18ce12f4` | `1f9caa0702b67da0ba107886b41e8086cb26b95edfe443b003684e621d2f0dc4` |
 | Sidecar / 校验文件 | `kdna-whitepaper-2.2.2.zh-CN.kdna.sha256` | `kdna-whitepaper-2.2.2.en.kdna.sha256` |
@@ -31,15 +31,15 @@
 
 ### 1. KDNA Reader, KDNA Work & Release Staging
 
-- **macOS Desktop App (`KDNA Reader v0.3.11`, Apple Silicon, Apple Notarized / 苹果公证桌面版):** [https://aikdna.com/en/downloads](https://aikdna.com/en/downloads) · [https://aikdna.com/zh/downloads](https://aikdna.com/zh/downloads) · GitHub Releases mirror & SHA-256: [`aikdna/kdna-reader-releases`](https://github.com/aikdna/kdna-reader-releases)
-- **Local-First Desktop Workspace (`KDNA Work v0.2.1`, `Public preview` / `公开预览版`, `Apache-2.0`):** [https://kdnawork.com](https://kdnawork.com) · GitHub Releases & SHA-256: [`aikdna/kdna-work`](https://github.com/aikdna/kdna-work) (local `.kdna` authoring, bundled *AIKDNA Whitepaper* `v2.2.2`, and embedded KDNA Reader; works locally without signing in using your own LLM API keys or local Ollama)
+- **macOS Desktop App (`KDNA Reader v0.3.12`, Build 39, Apple Silicon, Apple Notarized / 苹果公证桌面版):** [https://aikdna.com/en/downloads](https://aikdna.com/en/downloads) · [https://aikdna.com/zh/downloads](https://aikdna.com/zh/downloads) · GitHub Releases mirror & SHA-256: [`aikdna/kdna-reader-releases`](https://github.com/aikdna/kdna-reader-releases)
+- **Local-First Desktop Workspace (`KDNA Work v0.2.2`, `Public preview` / `公开预览版`, `Apache-2.0`):** [https://kdnawork.com](https://kdnawork.com) · GitHub Releases & SHA-256: [`aikdna/kdna-work`](https://github.com/aikdna/kdna-work) (local `.kdna` authoring, bundled *AIKDNA Whitepaper* `v2.2.2`—`v0.2.1` bundled `v2.2.1`—and embedded KDNA Reader; works locally without signing in using your chosen model provider or local Ollama)
 - **Repository Files (`v2.2.2`, verified & indexed, account-free):**
   - Chinese `v2.2.2` (`zh-CN`): [`kdna-whitepaper-2.2.2.zh-CN.kdna`](./kdna-whitepaper-2.2.2.zh-CN.kdna) · [`kdna-whitepaper-2.2.2.zh-CN.kdna.sha256`](./kdna-whitepaper-2.2.2.zh-CN.kdna.sha256)
   - English `v2.2.2` (`en`): [`kdna-whitepaper-2.2.2.en.kdna`](./kdna-whitepaper-2.2.2.en.kdna) · [`kdna-whitepaper-2.2.2.en.kdna.sha256`](./kdna-whitepaper-2.2.2.en.kdna.sha256)
 - **Direct CDN (`dl.aikdna.com`):** [`https://dl.aikdna.com/whitepaper/latest.json`](https://dl.aikdna.com/whitepaper/latest.json) · [`kdna-whitepaper-2.2.2.zh-CN.kdna`](https://dl.aikdna.com/whitepaper/2.2.2/kdna-whitepaper-2.2.2.zh-CN.kdna) · [`kdna-whitepaper-2.2.2.en.kdna`](https://dl.aikdna.com/whitepaper/2.2.2/kdna-whitepaper-2.2.2.en.kdna)
 - **GitHub Release Tag:** [`kdna-whitepaper-2.2.2`](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.2.2) · **Zenodo Concept DOI:** [`10.5281/zenodo.24942588`](https://doi.org/10.5281/zenodo.24942588) (previous `kdna-whitepaper-2.2.1`, `2.2.0`, `2.1.2`, `2.1.1`, `2.1.0`, `1.0.2`, and `1.0.1` files remain preserved in this directory for explicit `kdna diff` inspection and version-pinned links).
 
-`KDNA Reader` (`v0.3.11`) is permanently free without usage limits (`中文 / English` UI, `Light / Dark` mode, local password unlock, and lossless `.kdna` export): both bundled bilingual *AIKDNA Whitepaper* `v2.2.2` editions and any local public or password-protected `.kdna` file open offline completely without signing in. `KDNA Reader v0.3.11` also checks `dl.aikdna.com/whitepaper/latest.json` directly for future incremental Whitepaper updates. Optional free `AIKDNA ID` sign-in unlocks multi-tab side-by-side comparison only.
+`KDNA Reader` (`v0.3.12`) is permanently free without usage limits (`中文 / English` UI, `Light / Dark` mode, local password unlock, local multi-tab reading without signing in, and lossless `.kdna` export): both bundled bilingual *AIKDNA Whitepaper* `v2.2.2` editions and any local public or password-protected `.kdna` file open offline completely without signing in. `KDNA Reader` also checks `dl.aikdna.com/whitepaper/latest.json` directly for future incremental Whitepaper updates (earlier `KDNA Reader v0.3.11` and `aikdna` iOS `1.1` builds bundle `v2.2.1` offline).
 
 ### 2. Official CLI, MCP & Python SDK (`@aikdna/kdna-cli@0.48.0` · `@aikdna/kdna-mcp-server@0.10.0` · `aikdna==0.9.2` · macOS / Windows / Linux)
 
@@ -63,9 +63,9 @@ npx -y @aikdna/kdna-cli@0.48.0 read references/public/kdna-whitepaper/kdna-white
 npx -y @aikdna/kdna-cli@0.48.0 read references/public/kdna-whitepaper/kdna-whitepaper-2.2.2.en.kdna \
   --mode exact_selection --judgment-id judgment:origins,judgment:work-itself,judgment:organization-and-fde --allow-read --format human
 
-# Compare 2.2.0 -> 2.2.2 explicitly before upgrading
+# Compare 2.2.1 -> 2.2.2 explicitly before upgrading
 npx -y @aikdna/kdna-cli@0.48.0 diff \
-  references/public/kdna-whitepaper/kdna-whitepaper-2.2.0.en.kdna \
+  references/public/kdna-whitepaper/kdna-whitepaper-2.2.1.en.kdna \
   references/public/kdna-whitepaper/kdna-whitepaper-2.2.2.en.kdna \
   --format human
 ```
@@ -82,13 +82,16 @@ npm run read -- --id @aikdna/kdna-whitepaper-en --allow-read --mode catalog
 
 ---
 
-## Version Evolution (`1.0.0` → `1.0.1` → `1.0.2` → `2.0.0` → `2.1.0` → `2.1.1` → `2.1.2` → `2.2.0` → `2.2.2`)
+## Version Evolution (`1.0.0` → `1.0.1` → `1.0.2` → `2.0.0` → `2.1.0` → `2.1.1` → `2.1.2` → `2.2.0` → `2.2.1` → `2.2.2`)
 
 Updating a judgment work is never a silent background overwrite (`judgment:version-upgrade-consent`):
 
-- **What Changed in `2.2.2` (`2026-12-16` · Forge Positioning, Prompt-Caching & Evidentiary Guardrails, and Editorial Refinement; 44/44 IDs 100% Preserved):**
+- **What Changed in `2.2.2` (`2026-12-22` · Craft Quality Contract, Catalog Routing Cues & Editorial Clarity; 44/44 IDs 100% Preserved):**
+  1. **Craft & Catalog-Projection Refinement (`kdna.quality-contract/1`):** Rewrote 42 English topics into idiomatic questions, split compound Chinese questions (`#31` and `#18`), tightened all 44 `applies_when` cues for Step 1 `catalog` projection, neutralized control-plane provider wording (`#09`), removed non-conceptual jargon (`#14` and introductory materials), and split 29 long Chinese boundary sentences for natural readability.
+  2. **100% Structural & ID Compatibility:** Preserves all 44 `judgment:*` IDs, 68 relations, 7 conflict brakes, 6 exceptions, and 42 examples, adds `revision:2.2.2` (`10` revisions total), and passes `@aikdna/kdna-cli@0.48.0` `validate --system` and `lint --closure --allow-read` with `0` warnings and `0` advisories (worst mandatory closure `9/44` = `20%`, max `4` hops).
+- **What Changed in `2.2.1` (`2026-12-16` · Forge Positioning, Prompt-Caching & Evidentiary Guardrails, and Editorial Refinement; 44/44 IDs 100% Preserved):**
   1. **Refined 9 Judgments (`judgments: +0 -0 ~9 =35`, `relations: +0 -0 ~1 =67`):** Deepened the gradual forging rhythm, prompt-caching and autonomous multi-step evidentiary guardrails, and clear control-plane / living-judgment framing across `judgment:origins`, `judgment:meaning-of-judgment`, `judgment:living-judgment-vs-passive-wiki`, `judgment:kb-wiki-memory-complement`, `judgment:asset-quality`, `judgment:creation-three-paths`, `judgment:control-plane-architecture`, `judgment:open-ecosystem`, and `judgment:technical-evolution`, along with clean typographic polish across both languages.
-  2. **100% Structural & ID Compatibility:** Preserves all 44 `judgment:*` IDs, 68 relations, 7 conflict brakes, 6 exceptions, and 42 examples, adds `revision:2.2.2` (`9` revisions total), and passes `@aikdna/kdna-cli@0.48.0` `validate --system` and `lint --closure --allow-read` with `0` warnings and `0` advisories (worst mandatory closure `9/44` = `20%`, max `4` hops).
+  2. **100% Structural & ID Compatibility:** Preserves all 44 `judgment:*` IDs, 68 relations, 7 conflict brakes, 6 exceptions, and 42 examples, adds `revision:2.2.1` (`9` revisions total), and passes `@aikdna/kdna-cli@0.47.11` `validate --system` and `lint --closure --allow-read` with `0` warnings and `0` advisories (worst mandatory closure `9/44` = `20%`, max `4` hops).
 - **What Changed in `2.2.0` (`2026-12-13` · Four New Architecture & Practice Judgments, 40/40 Prior IDs 100% Preserved):**
   1. **Four New First-Class Judgments (`40` → `44`):**
      - `#08` `judgment:kb-wiki-memory-complement`: Clarifies the two-layer partnership between enterprise knowledge bases, AI wikis, agent memory layers (facts, records, and retrieval), and `.kdna` (human trade-offs, taste, boundaries, and conflict brakes).
