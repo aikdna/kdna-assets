@@ -1,7 +1,7 @@
 # 老子与爱比克泰德参考 KDNA 的创建说明
 
 > **历史归档记录（Archived Pre-`0.6.0` Record）：** 下面两件早期示范资产（`@aikdna/laozi-wuwei@0.1.1`、`@aikdna/epictetus-control-and-character@0.1.1`）及 `@aikdna/verification-scope@0.1.5` 均已从公开面撤下，其历史字节仅保留在仓库 Git 历史中，不再属于现行公开索引或下载面。
-> 当前官方公开作品为中英双语 **《AIKDNA白皮书》**（仓库当前冻结索引 `v2.2.0`，下一目标发布 `v2.2.1` 校验和待发布回填）及配套中英双语示范体系（`human-writing-system`、`code-review-system`、`fde-enterprise-ai-delivery`、`production-release-gate`），详见 [`../README.md`](../README.md) 与 [`../references/public/kdna-whitepaper/README.md`](../references/public/kdna-whitepaper/README.md)。下文“技术构建”中的 `kdna plan-load` / `kdna load` 为已退役的早期 `0.1.0` 命令，仅作历史备忘。
+> 当前官方公开作品为中英双语 **《AIKDNA白皮书》**（`v2.2.2`）及配套中英双语示范体系（`human-writing-system`、`code-review-system`、`fde-enterprise-ai-delivery`、`production-release-gate`、`app-store-review-boundaries`），详见 [`../README.md`](../README.md) 与 [`../references/public/kdna-whitepaper/README.md`](../references/public/kdna-whitepaper/README.md)。下文“技术构建”中的 `kdna plan-load` / `kdna load` 为已退役的早期 `0.1.0` 命令，仅作历史备忘。
 
 本仓库此前提供两个公开参考资产：
 
