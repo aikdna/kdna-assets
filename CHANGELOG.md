@@ -1,3 +1,11 @@
+# Changelog
+
+## AIKDNA Whitepaper `2.2.2`, Companion Exemplar `1.1.0` Releases & Toolchain Alignment — 2026-12-23 to 2027-01-01
+
+- Publish **《AIKDNA白皮书》 `v2.2.2`** (`kdna-whitepaper-2.2.2.zh-CN.kdna`, `5,385,169` bytes, `sha256:983dc6dde119cd71c23f4155b574f2ae766147090c4c2729de58ecdb18ce12f4`, creator `张零`) and ***AIKDNA Whitepaper* `v2.2.2`** (`kdna-whitepaper-2.2.2.en.kdna`, `5,600,956` bytes, `sha256:1f9caa0702b67da0ba107886b41e8086cb26b95edfe443b003684e621d2f0dc4`, creator `Zhang Ling`) under `CC-BY-4.0` (`44` structured judgments across `5` thematic sections, `68` relations, `7` conflict brakes, `6` conditional exceptions, `42` examples, `10` revisions), indexing both in `index/current.json` alongside preserved historical editions (`1.0.1`–`2.2.1`) for explicit `kdna diff` verification.
+- Archive five bilingual (`zh-CN` & `en`, `Apache-2.0`) companion domain exemplar `v1.1.0` GitHub Releases (`kdna-human-writing-system-1.1.0`, `kdna-code-review-system-1.1.0`, `kdna-fde-enterprise-ai-delivery-1.1.0`, `kdna-production-release-gate-1.1.0`, and `kdna-app-store-review-boundaries-1.1.0`) and add the `brand/motion/` 3D optical brand kit.
+- Upgrade the offline vendored CI toolchain (`vendor/`, `package.json`, `package-lock.json`, `toolchain-files.json`, `public-contract-binding.json`, and `index/current.json`) to `@aikdna/kdna-cli@0.48.0`, `@aikdna/kdna-core@0.38.0`, and `@aikdna/kdna-read@0.14.0`, and align public README toolchain coordinates (`@aikdna/kdna-cli@0.49.1`, `@aikdna/kdna-core@0.39.1`, `@aikdna/kdna-read@0.15.1`, `@aikdna/kdna-mcp-server@0.10.3`, PyPI `aikdna==1.0.1`, unified `16/24/64 MiB` capacity ceilings) and `dl.aikdna.com/whitepaper/2.2.2/` download links.
+
 ## AIKDNA Whitepaper `2.2.1` & Toolchain Alignment (`0.47.11` / `0.37.17` / `0.13.11`) — 2026-12-16
 
 - Publish **《AIKDNA白皮书》 `v2.2.1`** (`kdna-whitepaper-2.2.1.zh-CN.kdna`, `5,328,835` bytes, `sha256:3173893dccceea709fcc646ccdb53431c3d706644056c92a102d2cdbaf7f552a`, creator `张零`) and ***AIKDNA Whitepaper* `v2.2.1`** (`kdna-whitepaper-2.2.1.en.kdna`, `5,440,175` bytes, `sha256:9c9ea5fd8228679e2ada5b19cad01a22f1d756d313582e0d27985da910c65ef3`, creator `Zhang Ling`) under `CC-BY-4.0`, indexing both in `index/current.json` while retaining `2.2.0` and all earlier `.kdna` / `.sha256` files unchanged for explicit `kdna diff` verification.
@@ -23,7 +31,7 @@
 
 - Publish **《KDNA白皮书》 `v1.0.2`** (`kdna-whitepaper-1.0.2.zh-CN.kdna`, `2,725,359` bytes, `sha256:e344944a53f8d4bb2ca40a8d42bcd3c104e3067bfa92dce99e327cbc5aed40aa`, creator `张零`) and **_KDNA Whitepaper_ `v1.0.2`** (`kdna-whitepaper-1.0.2.en.kdna`, `2,843,386` bytes, `sha256:6da515820eed210508d72a4ddbf68f7052cb180afe592c64e85e9a3fbb60c49e`, creator `Zhang Ling`) under `CC-BY-4.0`, indexing both in `index/current.json` while retaining `1.0.1` `.kdna` and `.sha256` files in-place for explicit `kdna diff` verification and version-pinned links.
 - Recompile with language-neutral ASCII `method_roles` (`0` Chinese characters anywhere in `kdna-whitepaper-1.0.2.en.kdna`), populate bilingual human-readable `name` display titles across all `17` structural entities (`11` `materials`, `2` `shared_declarations`, `4` `sources`), encode the `5` thematic reading sections in non-critical `kdna.reading-sections/1` metadata without semantic inheritance (`parent_ref: null`), embed verified `checksums.json` (`kdna.checksums.document/2`), and complete pure editorial/typographic polish with zero substantive claim change.
-- Upgrade the offline vendored toolchain and exact manifest graph to `@aikdna/kdna-core@0.37.11`, `@aikdna/kdna-read@0.13.5`, and `@aikdna/kdna-cli@0.44.0`, and tighten `scripts/check-public-surface.mjs` public repository allowlisting.
+- Upgrade the offline vendored toolchain and exact manifest graph to `@aikdna/kdna-core@0.37.11`, `@aikdna/kdna-read@0.13.5`, and `@aikdna/kdna-cli@0.44.0`, and tighten `scripts/check-public-surface.mjs` public link and boundary verification.
 
 ## KDNA Whitepaper `1.0.1` Release & Surface Alignment — 2026-11-13
 
@@ -69,16 +77,14 @@
 - Current integration observations and new source archive require separate independent acceptance; no publication.
 - Withdraw every public reference asset from the current public surface: `laozi-wuwei`, `epictetus-control-and-character` and `verification-scope` leave `index/current.json`, `index/legacy-current.json` and this repository's downloads, because the first public asset published from here will be the KDNA white paper. The removed bytes are preserved outside the public surface with a SHA-256 and size manifest before removal. Removal is not deletion: the bytes stay readable from this repository's Git history (`git show 1423769:references/public/<slug>/<file>`). The releases that carried them were also emptied: the five assets of `0.1.1` and the four of `sage-reference-assets-v0.1.0` are withdrawn, and both releases now host no download. The receipts under `evidence/` are kept as history and say so. The CI-leg registry follows the new state; `index/history/public-read-original-observation.json` is retained as a frozen observation of the earlier state.
 
-# 0.2.0-rc.public-read.1 — 2026-09-10
+## 0.2.0-rc.public-read.1 — 2026-09-10
 
 - Add a schema 2 current index, exact offline public dependency graph, and read-only Core/Read adapter with explicit per-call permission and result channels.
 - Preserve both original public references and accurately index their rejection by the current Core/Read graph; retain the former index as history.
 - Check paths, asset and license digests, observation consistency, and installed dependency bytes before use. Use the official Node admission entry point for compressed assets.
 - Exercise default deny, explicit permission, selection, whole-asset semantics, budget outcomes, historical rejection, and changed-input boundaries. No official 100-asset distribution, CS1 interpretation, content-quality certification, publication, or action authorization is implied.
 
-# Changelog
-
-## Unreleased
+## Early Foundation (Pre-0.2.0)
 
 - Add product-neutral public fixtures and conformance checks for Creation workspace compilation, exact asset identity, Runtime loading, and cross-implementation projection.
 - Keep fixture provenance, authorization, format validity, semantic fidelity, and external assessment as separate claims.
